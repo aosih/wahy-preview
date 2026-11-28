@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>جمعية وحي لتحفيظ القرآن الكريم بمحافظة ميسان</title>
+<meta name="description" content="جمعية وحي — الجمعية الخيرية لتحفيظ القرآن الكريم بمحافظة ميسان، ترخيص رقم 3149. حلقات تحفيظ رجالية ودور نسائية، ومجامع صيفية ورمضانية، وبرامج تصحيح التلاوة.">
+<meta name="theme-color" content="#1f5254">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Amiri:wght@700&display=swap">
+<style>
+/* هوية وحي: تيل داكن مهيمن، أخضر مساند، ذهبي للتفاصيل، قوس المحراب من الشعار هو الإطار. */
+:root{
+ --teal:#1f5254;--teal-d:#163b3d;--teal-x:#0f2c2d;--teal-2:#2e8c7d;--mint:#e5efea;--mint-2:#d5e6df;
+ --gold:#e1b84a;--gold-d:#b98d22;--gold-l:#f6e7b8;--cream:#fbf8f1;--sand:#f4efe3;--line:#e8e0cd;
+ --ink:#1b2a2b;--muted:#4e6061;--plum:#4a3352;
+ --r-l:28px;--r-m:20px;--r-s:14px;
+ --shadow:0 18px 44px rgba(22,59,61,.12);
+ --arch:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 1250' preserveAspectRatio='none'%3E%3Cpath d='M0 1250L0 560C0 250 230 150 500 0C770 150 1000 250 1000 560L1000 1250Z'/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:92px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.75 'IBM Plex Sans Arabic',system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;text-wrap:pretty}
+h1,h2,h3,h4{font-family:'Alexandria','IBM Plex Sans Arabic',sans-serif;margin:0;text-wrap:balance;color:var(--teal-d);letter-spacing:0}
+p{margin:0;text-wrap:pretty}
+a{color:inherit;text-decoration:none}
+img,video{display:block;max-width:100%}
+button{font:inherit}
+.wrap{width:100%;max-width:1240px;margin-inline:auto;padding-inline:clamp(16px,4vw,32px)}
+.num{direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums}
+.sec{padding-block:clamp(64px,9vw,112px)}
+.kicker{display:inline-flex;align-items:center;gap:8px;font:600 14px/1 'Alexandria',sans-serif;color:var(--teal-2)}
+.kicker .dia{background:var(--gold)}
+.eyebrow .sm{display:none}
+br.m{display:none}
+@media (max-width:980px){br.m{display:inline}}
+@media (max-width:400px){.eyebrow .lg{display:none}.eyebrow .sm{display:inline}}
+.dia{width:8px;height:8px;border-radius:2px;background:var(--gold);transform:rotate(45deg);flex:none;display:inline-block}
+.h2{font-size:clamp(28px,3.4vw,42px);font-weight:700;line-height:1.5;margin-top:10px;text-wrap:balance}
+.lead{font-size:clamp(16px,1.5vw,18px);color:var(--muted);line-height:1.9}
+.shead{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:clamp(28px,4vw,44px)}
+.shead .lead{max-width:540px;margin-top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:16px;font:600 16px/1 'Alexandria',sans-serif;white-space:nowrap;border:0;cursor:pointer;transition:transform .15s ease,background-color .2s ease,box-shadow .25s ease,color .2s}
+.btn:active{transform:scale(.98)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:12px}
+.btn-primary{background:var(--teal);color:#fff;box-shadow:0 10px 24px rgba(31,82,84,.22)}
+.btn-primary:hover{background:var(--teal-d);box-shadow:0 14px 32px rgba(31,82,84,.3)}
+.btn-gold{background:var(--gold);color:var(--teal-x)}
+.btn-gold:hover{background:#ebc65f;box-shadow:0 12px 28px rgba(185,141,34,.3)}
+.btn-ghost{background:#fff;color:var(--teal);border:1.5px solid var(--line)}
+.btn-ghost:hover{border-color:var(--teal-2)}
+.btn-light{background:#fff;color:var(--teal-d)}
+.ico{width:20px;height:20px;flex:none}
+.arrow{transition:transform .2s}
+a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r-m)}
+
+/* ============ header ============ */
+.top{position:sticky;top:0;z-index:40;background:rgba(251,248,241,.86);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+.top.scrolled{border-color:#ece4d1;box-shadow:0 8px 28px rgba(22,59,61,.07)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:86px;transition:min-height .3s}
+.top.scrolled .bar{min-height:70px}
+.logo{height:62px;width:auto;transition:height .3s}.top.scrolled .logo{height:52px}
+.nav{display:flex;align-items:center;gap:2px}
+.navlink{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;border-radius:10px;font-size:15px;font-weight:500;color:#2c3d3e;transition:background-color .2s,color .2s}
+.navlink:hover{background:#f0eadb;color:var(--teal-d)}
+.navlink[aria-current]{color:var(--teal);font-weight:600}
+.hact{display:flex;align-items:center;gap:8px}
+.hdon{min-height:46px;padding:0 18px;font-size:15px}
+.iconbtn{display:none;align-items:center;justify-content:center;width:46px;height:46px;border-radius:14px;border:1px solid var(--line);background:#fff;color:var(--teal);cursor:pointer;padding:0}
+.mnav{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease;border-top:1px solid transparent}
+.mnav>div{overflow:hidden}
+.mnav.open{grid-template-rows:1fr;border-color:#ece4d1}
+.mnav a{display:flex;align-items:center;min-height:52px;padding-inline:20px;font-size:16px;font-weight:500;border-bottom:1px solid #f0e9da}
+
+/* ============ hero ============ */
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#fbf8f1 0%,#f3ecdc 100%)}
+.hero-bg{position:absolute;inset:0;pointer-events:none}
+.pat{position:absolute;inset:-180px 0;background:url(assets/pattern.svg) 0 0/160px 160px}
+.halo{position:absolute;width:min(70vw,900px);aspect-ratio:1;inset-inline-end:-10vw;top:46%;translate:0 -50%;border-radius:50%;background:radial-gradient(closest-side,rgba(225,184,74,.26),rgba(225,184,74,0))}
+.spark{position:absolute;width:16px;height:16px;color:var(--gold)}
+.hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(32px,5vw,72px);align-items:center;padding-block:clamp(40px,6vw,88px) clamp(56px,7vw,104px)}
+.hero-text{display:flex;flex-direction:column;align-items:flex-start;gap:22px;container-type:inline-size}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;min-height:38px;padding:0 16px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:14px;font-weight:500;color:var(--teal)}
+.h1{font-size:clamp(30px,12cqi,72px);line-height:1.55;font-weight:800}
+.h1 .ln{display:block;white-space:nowrap}
+.h1 em{font-style:normal;color:var(--teal-2)}
+.hero .lead{max-width:560px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.trust{display:flex;flex-wrap:wrap;gap:10px 24px;padding-top:6px}
+.trust div{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--muted);font-weight:500}
+.trust b{font:700 20px/1 'Alexandria',sans-serif;color:var(--teal-d)}
+.trust i{width:6px;height:6px;border-radius:2px;background:var(--gold);transform:rotate(45deg)}
+.visual{position:relative;width:100%;max-width:470px;margin-inline-start:auto}
+.arch{position:relative;aspect-ratio:1000/1250;filter:drop-shadow(0 34px 44px rgba(22,59,61,.2))}
+.arch-in{position:absolute;inset:0;-webkit-mask:var(--arch) 0 0/100% 100% no-repeat;mask:var(--arch) 0 0/100% 100% no-repeat;background:#d8cfb8;overflow:hidden}
+.arch-in img{position:absolute;inset:-8% 0 auto 0;width:100%;height:116%;object-fit:cover;object-position:50% 40%;will-change:transform}
+.arch-in::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,44,45,0) 55%,rgba(15,44,45,.35) 100%)}
+.arch-line{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.float{position:absolute;display:flex;width:max-content;max-width:calc(100vw - 24px);align-items:center;gap:12px;padding:12px 16px;border-radius:18px;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 16px 36px rgba(22,59,61,.18);border:1px solid rgba(232,224,205,.8)}
+.float .fi{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;flex:none}
+.float b{display:block;font:800 20px/1.5 'Alexandria',sans-serif;color:var(--teal-d)}
+.float div>span{display:block;font-size:13px;color:var(--muted);line-height:1.4;font-weight:500}
+.f1{top:16%;inset-inline-end:78%;animation:bob 6s ease-in-out infinite}
+.f2{bottom:9%;inset-inline-start:76%;animation:bob 7s ease-in-out -2s infinite}
+@keyframes bob{50%{translate:0 -10px}}
+
+/* ============ verses band ============ */
+.band{position:relative;background:var(--teal);color:#f3efe2;overflow:hidden;border-block:1px solid rgba(225,184,74,.35)}
+.mq{display:flex;width:max-content;animation:mq 46s linear infinite}
+.band:hover .mq{animation-play-state:paused}
+.mq-g{display:flex;align-items:center;gap:36px;padding-inline-end:36px;min-height:88px}
+.mq-i{display:flex;align-items:baseline;gap:14px;white-space:nowrap}
+.mq-i q{font:700 clamp(22px,2.3vw,28px)/1.6 'Amiri',serif;quotes:"«" "»"}
+.mq-i small{font-size:14px;color:var(--gold);font-weight:600}
+.mq-s{width:12px;height:12px;color:var(--gold);flex:none}
+@keyframes mq{to{transform:translateX(50%)}}
+
+/* ============ about ============ */
+.about-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,5vw,72px);align-items:start}
+.stmt{font:500 clamp(22px,2.6vw,32px)/1.85 'Alexandria',sans-serif;color:var(--teal-d);margin-top:20px}
+.stmt .w{display:inline-block}
+.stmt .hl{color:var(--teal-2)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:32px}
+.fact{display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:var(--r-s);background:#fff;border:1px solid var(--line)}
+.fact .fi{width:42px;height:42px;border-radius:12px;background:var(--mint);color:var(--teal);display:grid;place-items:center;flex:none}
+.fact b{display:block;font:700 16px/1.4 'Alexandria',sans-serif;color:var(--teal-d)}
+.fact div>span{display:block;font-size:13px;color:var(--muted);line-height:1.5}
+.vm{display:flex;flex-direction:column;gap:14px}
+.vm-card{position:relative;overflow:hidden;padding:28px;border-radius:var(--r-l);background:var(--teal);color:#eef3ef}
+.vm-card.alt{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.vm-card h3{display:flex;align-items:center;gap:10px;font-size:18px;color:var(--gold);margin-bottom:10px}
+.vm-card.alt h3{color:var(--gold-d)}
+.vm-card p{font:600 clamp(18px,1.7vw,21px)/1.8 'Alexandria',sans-serif}
+.vm-card.alt p{color:var(--teal-d)}
+.vm-card svg.bgarch{position:absolute;inset-inline-start:-40px;bottom:-60px;width:180px;opacity:.14}
+.goals{display:flex;flex-wrap:wrap;gap:10px;margin-top:clamp(36px,5vw,56px)}
+.goals h3{width:100%;font-size:18px;margin-bottom:4px}
+.goal{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:8px 16px 8px 18px;line-height:1.6;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:15px;font-weight:500;color:var(--teal-d)}
+.goal i{font:700 13px/1 'Alexandria',sans-serif;font-style:normal;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--gold-l);color:var(--gold-d);flex:none}
+
+/* ============ numbers ============ */
+.numbers{position:relative;overflow:hidden;background:var(--teal-d);color:#e7efeb}
+.numbers .pat2{position:absolute;inset:0;background:url(assets/pattern.svg) 0 0/160px 160px;opacity:.5;mix-blend-mode:screen}
+.numbers .h2{color:#fff}
+.numbers .kicker{color:var(--gold)}
+.numbers .lead{color:#b9cec8}
+.tabs{display:inline-flex;gap:4px;padding:5px;border-radius:16px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12)}
+.tab{min-height:44px;padding:0 18px;white-space:nowrap;border:0;border-radius:12px;background:transparent;color:#cfe0da;font:600 15px/1 'Alexandria',sans-serif;cursor:pointer;transition:background-color .25s,color .25s}
+.tab[aria-selected="true"]{background:var(--gold);color:var(--teal-x)}
+.nboard{position:relative;display:grid;grid-template-columns:minmax(0,1.3fr) repeat(2,minmax(0,1fr));gap:14px}
+.ntile{position:relative;display:flex;flex-direction:column;gap:14px;padding:24px;border-radius:var(--r-m);background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.1);overflow:hidden;transition:border-color .3s}
+@media (hover:hover){.ntile:hover{border-color:rgba(225,184,74,.4)}}
+.nt-h{display:flex;align-items:center;gap:12px}
+.ntile .ti{width:44px;height:44px;border-radius:12px;background:rgba(225,184,74,.16);color:var(--gold);display:grid;place-items:center;flex:none}
+.nt-h .nl{font:600 16px/1.5 'Alexandria',sans-serif;color:#e3ece9}
+.nv{display:block;text-align:right;font:800 clamp(34px,3.4vw,50px)/1.15 'Alexandria',sans-serif;color:#fff}
+.split{display:flex;gap:4px;height:8px;margin-top:auto;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden}
+.split i{display:block;width:0;height:100%;border-radius:99px;transition:width .9s cubic-bezier(.2,.8,.2,1),opacity .35s}
+.split .sm{background:#5fc3ae}.split .sw{background:var(--gold)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;line-height:1.5;color:#b7ccc6}
+.legend span{display:inline-flex;align-items:center;gap:6px;transition:opacity .3s}
+.legend span.dim{opacity:.4}
+.legend b{font:700 14px/1 'Alexandria',sans-serif;color:#fff}
+.dot{width:8px;height:8px;border-radius:50%;flex:none}.dot.m{background:#5fc3ae}.dot.w{background:var(--gold)}
+.feat{grid-row:span 2;padding:clamp(24px,3vw,36px);gap:18px;background:linear-gradient(160deg,rgba(225,184,74,.16),rgba(255,255,255,.05) 60%);border-color:rgba(225,184,74,.32)}
+.feat .nt-h .nl{font-size:18px}
+.feat .nv{font-size:clamp(64px,8vw,116px);line-height:1.05}
+.feat .note{font-size:16px;line-height:1.8;color:#c9dbd6;max-width:380px}
+.feat .split{height:12px}
+.feat .legend{font-size:15px;gap:8px 22px}.feat .legend b{font-size:18px}
+.src{position:relative;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:18px;font-size:13px;color:#9fb9b2}
+.src a{color:var(--gold);font-weight:600;display:inline-flex;align-items:center;gap:6px}
+.harvest{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center;margin-top:clamp(28px,4vw,40px);padding:24px 28px;border-radius:var(--r-m);background:rgba(225,184,74,.07);border:1px solid rgba(225,184,74,.28)}
+.hh{display:flex;align-items:center;gap:14px}
+.hh .ti{width:48px;height:48px;border-radius:14px;background:var(--gold);color:var(--teal-x);display:grid;place-items:center;flex:none}
+.hh h3{color:#fff;font-size:20px;line-height:1.5}
+.hh div>span{display:block;font-size:14px;line-height:1.6;color:#a9c2bc}
+.hgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.hv{padding:4px 24px;border-inline-start:1px solid rgba(255,255,255,.12)}
+.hv b{display:block;text-align:right;font:800 32px/1.3 'Alexandria',sans-serif;color:var(--gold)}
+.hv>span{display:block;margin-top:2px;font-size:14px;line-height:1.6;color:#d5e3de}
+
+/* ============ programs ============ */
+.programs{background:var(--cream)}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.prog{display:flex;flex-direction:column;overflow:hidden;transition:transform .3s ease,box-shadow .3s ease}
+.pimg{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--mint);margin:10px 10px 0;border-radius:200px 200px 16px 16px/120px 120px 16px 16px}
+.pimg img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.pimg .tag{position:absolute;bottom:12px;inset-inline-start:12px;display:inline-block;line-height:30px;padding:0 12px;border-radius:999px;background:rgba(255,255,255,.94);color:var(--teal);font-size:13px;font-weight:600}
+.pbody{display:flex;flex-direction:column;gap:10px;padding:20px 22px 22px;flex:1}
+.pbody h3{font-size:20px;line-height:1.4}
+.pbody p{font-size:15px;color:var(--muted);line-height:1.8}
+.pfig{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:10px}
+.pfig span{display:inline-flex;align-items:baseline;gap:6px;min-height:34px;padding:6px 12px;border-radius:10px;background:var(--mint);font-size:13px;font-weight:500;color:var(--teal)}
+.pfig b{font:700 16px/1 'Alexandria',sans-serif;color:var(--teal-d)}
+.women{background:linear-gradient(160deg,#4a3352 0%,#2e2238 100%);color:#efe7f1;border-color:transparent}
+.women .pimg{background:transparent;display:grid;place-items:center}
+.women .pimg::before{content:"";position:absolute;inset:0;background:url(assets/pattern.svg) 0 0/120px 120px;opacity:.55;mix-blend-mode:screen}
+.women .houses{position:relative;display:flex;flex-direction:column;gap:8px;width:78%}
+.women .houses span{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 14px;border-radius:12px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.14);font:600 15px/1.2 'Alexandria',sans-serif;color:#fff}
+.women .houses span i{width:8px;height:8px;border-radius:2px;background:var(--gold);transform:rotate(45deg);flex:none}
+.women h3{color:#fff}.women p{color:#d8cbde}
+.women .pfig span{background:rgba(255,255,255,.1);color:#e9dcef}.women .pfig b{color:var(--gold)}
+@media (hover:hover){.prog:hover{transform:translateY(-6px);box-shadow:var(--shadow)}.prog:hover .pimg img{transform:scale(1.06)}}
+
+/* ============ gallery ============ */
+.gallery{padding-block:0 clamp(64px,9vw,112px);overflow:hidden}
+.grow{display:flex;width:max-content;animation:mq 70s linear infinite}
+.grow.rev{animation-direction:reverse;animation-duration:84s;margin-top:14px}
+.gallery:hover .grow{animation-play-state:paused}
+.gset{display:flex;gap:14px;padding-inline-end:14px}
+.gset img{height:clamp(170px,19vw,240px);width:auto;border-radius:18px;object-fit:cover;background:var(--mint)}
+.gcap{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:22px;font-size:14px;color:var(--muted)}
+
+/* ============ khatimat ============ */
+.khatm{position:relative;overflow:hidden;background:radial-gradient(120% 140% at 80% 0%,#5b3f63 0%,#3a2a44 45%,#1f1a2a 100%);color:#efe8f2}
+.khatm .pat2{position:absolute;inset:0;background:url(assets/pattern.svg) 0 0/160px 160px;opacity:.45;mix-blend-mode:screen}
+.kgrid{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.kbig{position:relative;display:grid;place-items:center;width:clamp(200px,24vw,300px);aspect-ratio:1}
+.kbig svg{position:absolute;inset:0;width:100%;height:100%}
+.kbig b{position:relative;font:800 clamp(96px,12vw,150px)/1 'Alexandria',sans-serif;color:var(--gold)}
+.khatm h2{color:#fff}
+.khatm .kicker{color:var(--gold)}
+.khatm .lead{color:#d6c9dc;max-width:620px;margin-top:14px}
+.kchips{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.kchips span{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 18px;border-radius:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);font:600 15px/1 'Alexandria',sans-serif;color:#fff}
+.kchips b{font:800 22px/1 'Alexandria',sans-serif;color:var(--gold)}
+.dua{margin-top:26px;font:700 clamp(22px,2.4vw,28px)/1.7 'Amiri',serif;color:var(--gold-l)}
+.kspark{position:absolute;width:14px;height:14px;color:var(--gold);opacity:0}
+
+/* ============ monthly ============ */
+.monthly{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--mint) 0%,#f4f0e5 100%)}
+.mgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,72px);align-items:center}
+.phone{position:relative;width:min(100%,330px);margin-inline:auto;aspect-ratio:9/18.6;border-radius:46px;background:#1d2427;padding:12px;box-shadow:0 40px 70px rgba(22,59,61,.28),inset 0 0 0 2px #2d373b}
+.phone::before{content:"";position:absolute;top:22px;left:50%;translate:-50% 0;width:90px;height:26px;border-radius:14px;background:#0b0f11;z-index:2}
+.screen{position:relative;width:100%;height:100%;border-radius:36px;overflow:hidden;background:#0f1317}
+.screen video{width:100%;height:100%;object-fit:cover}
+.play{position:absolute;inset:0;display:grid;place-items:center;border:0;background:linear-gradient(180deg,rgba(15,44,45,0) 40%,rgba(15,44,45,.55));cursor:pointer;color:#fff;transition:opacity .3s}
+.play span{display:grid;place-items:center;width:78px;height:78px;border-radius:50%;background:var(--gold);color:var(--teal-x);box-shadow:0 0 0 0 rgba(225,184,74,.6);animation:pulse 2.2s infinite}
+.play em{position:absolute;bottom:28px;font:600 15px/1 'Alexandria',sans-serif;font-style:normal}
+.play.hide{opacity:0;pointer-events:none}
+@keyframes pulse{70%{box-shadow:0 0 0 22px rgba(225,184,74,0)}100%{box-shadow:0 0 0 0 rgba(225,184,74,0)}}
+.badge100{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 16px;border-radius:999px;background:var(--teal);color:#fff;font:700 16px/1 'Alexandria',sans-serif}
+.badge100 b{color:var(--gold)}
+.steps{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:10px;counter-reset:s}
+.steps li{display:flex;align-items:center;gap:14px;min-height:60px;padding:10px 16px;border-radius:16px;background:#fff;border:1px solid var(--line);font-size:16px;font-weight:500}
+.steps li::before{counter-increment:s;content:counter(s);flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--teal);color:#fff;font:700 15px/1 'Alexandria',sans-serif}
+.steps li>span{flex:1}.steps li b{color:var(--teal-2);font-weight:600}
+.searchpill{display:flex;align-items:center;gap:12px;margin-top:16px;padding:8px 8px 8px 8px;padding-inline-start:20px;border-radius:18px;background:var(--teal-d);color:#fff}
+.searchpill .q{flex:1;font:700 clamp(16px,1.6vw,19px)/1.5 'Alexandria',sans-serif}
+.searchpill .q span{white-space:nowrap}
+.searchpill .q small{display:block;font:500 12px/1.4 'IBM Plex Sans Arabic',sans-serif;color:#a9c5be}
+.copy{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:0;border-radius:12px;background:var(--gold);color:var(--teal-x);font:600 14px/1 'Alexandria',sans-serif;cursor:pointer;flex:none}
+.goal100{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;margin-top:22px;padding:18px 20px;border-radius:20px;background:rgba(255,255,255,.7);border:1px solid var(--line)}
+.dots{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:5px}
+.dots i{aspect-ratio:1;border-radius:50%;background:var(--mint-2)}
+.dots i.on{background:var(--gold)}
+.goal100 p{font-size:14px;color:var(--muted);line-height:1.6;max-width:200px}
+.goal100 p b{display:block;font:800 22px/1.5 'Alexandria',sans-serif;color:var(--teal-d);white-space:nowrap}
+
+/* ============ support ============ */
+.sgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
+.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.proj{display:flex;flex-direction:column;gap:14px;padding:22px;transition:transform .25s,box-shadow .25s,border-color .25s}
+.proj .pi{width:52px;height:52px;border-radius:16px;background:var(--mint);color:var(--teal);display:grid;place-items:center}
+.proj h3{font-size:18px}
+.proj p{font-size:14px;color:var(--muted);line-height:1.7}
+.proj .more{margin-top:auto;display:inline-flex;align-items:center;gap:6px;color:var(--teal-2);font-weight:600;font-size:14px}
+.proj.wide{grid-column:span 2;flex-direction:row;align-items:center;background:var(--sand)}
+.proj.wide .pi{background:var(--gold);color:var(--teal-x)}
+@media (hover:hover){.proj:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d9ceb3}}
+.bank{padding:24px;border-radius:var(--r-l);background:var(--teal);color:#e8f0ec}
+.bank-h{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+.bank-h h3{color:#fff;font-size:20px}
+.bank-h span{font-size:13px;color:#a9c5be}
+.iban{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px;padding:12px 12px 12px 12px;padding-inline-start:16px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1)}
+.iban+.iban{margin-top:8px}
+.iban .t{font:600 14px/1.3 'Alexandria',sans-serif;color:var(--gold);min-width:74px}
+.iban code{font:600 clamp(13px,1.35vw,16px)/1.4 'IBM Plex Sans Arabic',monospace;direction:ltr;unicode-bidi:isolate;color:#fff;letter-spacing:.02em;text-align:end;word-break:break-all}
+.iban .copy{min-height:40px;padding:0 12px;background:rgba(255,255,255,.12);color:#fff}
+.iban .copy:hover{background:var(--gold);color:var(--teal-x)}
+.qrrow{display:flex;align-items:center;gap:16px;margin-top:16px;padding:14px;border-radius:16px;background:#fff;color:var(--ink)}
+.qrrow img{width:96px;height:96px;border-radius:10px;flex:none}
+.qrrow b{display:block;font:700 16px/1.5 'Alexandria',sans-serif;color:var(--teal-d);white-space:nowrap}
+.qrrow div>span{font-size:14px;color:var(--muted)}
+
+/* ============ governance ============ */
+.gov{background:var(--sand)}
+.ggrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:16px}
+.rings{padding:clamp(22px,3vw,32px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:center}
+.ring{position:relative;display:grid;place-items:center}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring .rv{position:absolute;text-align:center}
+.ring.big{width:clamp(210px,19vw,240px);aspect-ratio:1}
+.ring.big b{font:800 clamp(30px,2.8vw,38px)/1 'Alexandria',sans-serif;color:var(--teal-d)}
+.ring.big .rv>span{display:block;margin-top:6px;font-size:14px;color:var(--muted)}
+.subrings{display:flex;flex-direction:column;gap:14px}
+.sr{display:grid;grid-template-columns:76px minmax(0,1fr);gap:14px;align-items:center}
+.sr .ring{width:76px;height:76px}
+.sr .ring b{font:700 13px/1 'Alexandria',sans-serif;color:var(--teal-d)}
+.sr h4{font-size:16px;line-height:1.4}
+.sr div>span{font-size:13px;color:var(--muted)}
+.lic{display:flex;flex-direction:column;gap:16px;padding:clamp(22px,3vw,32px)}
+.lic-top{display:flex;gap:16px;align-items:center}
+.lic-top img{width:112px;height:112px;border-radius:12px;border:1px solid var(--line);flex:none}
+.lic-top h3{font-size:19px;line-height:1.5;white-space:nowrap}
+.lic-top p{font-size:14px;color:var(--muted);margin-top:4px}
+.lic-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px}
+.lic-list div{padding:12px 14px;border-radius:12px;background:var(--cream);border:1px solid var(--line)}
+.lic-list div>span{display:block;font-size:12px;color:var(--muted)}
+.lic-list b{display:block;font:700 15px/1.5 'Alexandria',sans-serif;color:var(--teal-d);white-space:nowrap}
+.reports{margin-top:16px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.rep{display:flex;align-items:center;gap:12px;padding:14px 16px;transition:transform .2s,box-shadow .2s,border-color .2s}
+.rep .ri{width:44px;height:52px;flex:none;border-radius:8px 14px 8px 8px;background:var(--mint);color:var(--teal);display:grid;place-items:center;font:700 11px/1 'Alexandria',sans-serif}
+.rep b{display:block;font:600 15px/1.45 'Alexandria',sans-serif;color:var(--teal-d)}
+.rep div>span{display:block;font-size:12px;color:var(--muted)}
+@media (hover:hover){.rep:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(22,59,61,.1);border-color:#d9ceb3}}
+
+/* ============ news ============ */
+.ngrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:16px}
+.ncard{display:flex;flex-direction:column;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.ncard .nimg{aspect-ratio:16/10;overflow:hidden;background:var(--mint)}
+.ncard .nimg img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .7s}
+.ncard .nb{display:flex;flex-direction:column;gap:10px;padding:20px 22px 22px;flex:1}
+.chip{align-self:flex-start;display:inline-block;line-height:28px;padding:0 12px;border-radius:999px;background:var(--mint);color:var(--teal);font-size:13px;font-weight:600}
+.ncard h3{font-size:19px;line-height:1.5}
+.ncard p{font-size:14px;color:var(--muted)}
+.ncard .more{margin-top:auto;display:inline-flex;align-items:center;gap:6px;color:var(--teal-2);font-weight:600;font-size:14px}
+@media (hover:hover){.ncard:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.ncard:hover .nimg img{transform:scale(1.05)}}
+
+/* ============ cta + footer ============ */
+.endcta{position:relative;overflow:hidden;background:var(--teal);color:#fff;border-radius:var(--r-l);padding:clamp(28px,5vw,56px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+.endcta h2{color:#fff;font-size:clamp(24px,3vw,36px);line-height:1.5}
+.endcta p{color:#c7dbd5;margin-top:8px}
+.endcta svg.bgarch{position:absolute;inset-inline-end:-40px;top:-40px;width:260px;opacity:.12}
+.foot{background:var(--teal-x);color:#cfe0db}
+.foot-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:40px;padding-block:56px 36px}
+.foot h3{font-size:16px;color:#fff;margin-bottom:12px}
+.fcol{display:flex;flex-direction:column;gap:2px;align-items:flex-start}
+.fcol a,.fcol span.l{display:inline-flex;align-items:center;gap:10px;min-height:40px;font-size:15px;transition:color .2s}
+.fcol a:hover{color:#fff}
+.plate{background:var(--cream);border-radius:16px;padding:12px 16px;margin-bottom:14px}
+.plate img{height:62px;width:auto}
+.fabout{font-size:14px;line-height:1.9;color:#a9c2bc;max-width:340px}
+.social{display:flex;gap:8px;margin-top:14px}
+.social a{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.07);transition:background-color .2s}
+.social a:hover{background:var(--gold);color:var(--teal-x)}
+.social svg{width:20px;height:20px}
+.copyr{border-top:1px solid rgba(255,255,255,.1);padding-block:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:13px;color:#93ada7}
+.toast{visibility:hidden;position:fixed;bottom:24px;left:50%;translate:-50% 140%;z-index:60;display:flex;align-items:center;gap:10px;min-height:52px;padding:0 20px;border-radius:16px;background:var(--teal-x);color:#fff;font-weight:600;box-shadow:0 18px 40px rgba(0,0,0,.25);transition:translate .35s cubic-bezier(.2,.9,.3,1.2)}
+.toast.show{translate:-50% 0;visibility:visible}
+.toast svg{color:var(--gold)}
+
+/* ============ nav dropdown + reports tabs ============ */
+.dd{position:relative}
+.dd>.navlink{border:0;background:transparent;font-family:inherit;cursor:pointer;gap:4px}
+.dd .chev{width:15px;height:15px;transition:transform .2s}
+.dd.open .chev{transform:rotate(180deg)}
+.ddm{position:absolute;top:calc(100% + 8px);inset-inline-start:0;z-index:5;min-width:210px;padding:6px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px rgba(22,59,61,.13);display:grid;gap:2px;opacity:0;visibility:hidden;translate:0 -4px;transition:opacity .2s,translate .2s,visibility .2s}
+.ddm::before{content:"";position:absolute;inset-inline:0;top:-10px;height:10px}
+.dd.open .ddm{opacity:1;visibility:visible;translate:0 0}
+@media (hover:hover){.dd:not(.shut):hover .ddm{opacity:1;visibility:visible;translate:0 0}.dd:not(.shut):hover .chev{transform:rotate(180deg)}}
+.ddm a{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:10px;font-size:15px;font-weight:500;color:#2c3d3e;white-space:nowrap}
+.ddm a:hover,.ddm a:focus-visible{background:var(--cream);color:var(--teal-d)}
+.mnav .msub{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:12px 20px 16px;border-bottom:1px solid #f0e9da}
+.mnav .msub>span{grid-column:1/-1;font-size:16px;font-weight:500}
+.mnav .msub a{min-height:44px;justify-content:center;padding-inline:10px;border:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:12px;background:#fff;font-size:15px;color:var(--teal)}
+.rephead{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:28px}
+.rephead h3{font-size:clamp(20px,2vw,24px);line-height:1.5}
+.rtabs{display:inline-flex;gap:4px;padding:5px;border-radius:16px;background:#fff;border:1px solid var(--line)}
+.rtab{min-height:44px;padding:0 18px;white-space:nowrap;border:0;border-radius:12px;background:transparent;color:var(--muted);font:600 15px/1 'Alexandria',sans-serif;cursor:pointer;transition:background-color .25s,color .25s}
+.rtab:hover{color:var(--teal-d)}
+.rtab[aria-selected="true"]{background:var(--teal);color:#fff}
+.reports[hidden]{display:none}
+.reports.in{animation:repin .3s ease both}
+@keyframes repin{from{opacity:0;translate:0 8px}to{opacity:1;translate:0 0}}
+.lic-list .sup{grid-column:1/-1}
+.lic-list .sup b{white-space:normal}
+.lic-list .sup b+b{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line)}
+.liclink{display:flex;align-items:center;gap:12px;min-height:52px;padding:4px 14px 4px 10px;border-radius:12px;border:1.5px dashed var(--line);font:600 15px/1.5 'Alexandria',sans-serif;color:var(--teal);transition:border-color .2s,background-color .2s}
+.liclink:hover{border-color:var(--teal-2);background:var(--cream)}
+.liclink .ri{width:36px;height:40px;flex:none;border-radius:7px 12px 7px 7px;background:var(--mint);color:var(--teal);display:grid;place-items:center;font:700 10px/1 'Alexandria',sans-serif}
+.liclink .arrow{margin-inline-start:auto}
+.stmt{text-align:justify;text-align-last:start}
+.vm-card p{text-align:justify;text-align-last:start}
+
+/* ============ responsive ============ */
+@media (min-width:981px) and (max-width:1180px){.f2{inset-inline-start:auto;inset-inline-end:3%}}
+@media (max-width:1180px){.navlink{font-size:14px;padding:0 7px}.hide-l{display:none}.reports{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:980px){
+ .nav{display:none}.iconbtn{display:inline-flex}
+ .hero-grid,.about-grid,.mgrid,.sgrid,.ggrid,.kgrid{grid-template-columns:minmax(0,1fr)}
+ .visual{max-width:380px;margin-inline:auto}
+ .f1{inset-inline-end:auto;inset-inline-start:-6%;top:12%}
+ .f2{inset-inline-start:auto;inset-inline-end:-6%;bottom:8%}
+ .nboard{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .feat{grid-column:1/-1;grid-row:auto}
+ .harvest{grid-template-columns:minmax(0,1fr);gap:20px}
+ .hgrid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:18px}
+ .hv:nth-child(odd){border-inline-start:0;padding-inline-start:0}
+ .pgrid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:calc(-1*clamp(16px,4vw,32px));padding-inline:clamp(16px,4vw,32px);padding-bottom:8px;scrollbar-width:none}
+ .pgrid::-webkit-scrollbar{display:none}
+ .prog{flex:0 0 min(80vw,360px);scroll-snap-align:start}
+ .kgrid{justify-items:center;text-align:center}
+ .kchips{justify-content:center}.khatm .lead{margin-inline:auto}
+ .phone{width:min(78vw,300px)}
+ .ngrid{grid-template-columns:minmax(0,1fr)}
+ .foot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .fcol.first{grid-column:1/-1}
+ .shead{flex-direction:column;align-items:flex-start;gap:16px}
+ .logo{height:52px}.top.scrolled .logo{height:46px}.bar{min-height:74px}.top.scrolled .bar{min-height:64px}
+}
+@media (max-width:640px){
+ .ctas{width:100%}.ctas .btn{flex:1 1 100%}
+ .facts{grid-template-columns:minmax(0,1fr)}
+ .ntile{padding:18px 16px;gap:12px}.feat{padding:22px 18px}
+ .ntile:not(.feat) .nt-h{flex-direction:column;align-items:flex-start;gap:8px}
+ .nt-h .nl{white-space:nowrap}
+ .nt-h{gap:10px}.ntile .ti{width:38px;height:38px}.nt-h .nl{font-size:14px}
+ .nv{font-size:clamp(28px,8vw,34px)}
+ .harvest{padding:20px 18px}.hv{padding:2px 16px}.hv b{font-size:26px}
+ .rings{grid-template-columns:minmax(0,1fr);justify-items:center}
+ .subrings{width:100%}
+ .projects{grid-template-columns:minmax(0,1fr)}
+ .proj.wide{grid-column:auto;flex-direction:column;align-items:flex-start}
+ .lic-list{grid-template-columns:minmax(0,1fr)}
+ .reports{grid-template-columns:minmax(0,1fr)}
+ .iban{grid-template-columns:minmax(0,1fr) auto;row-gap:4px}
+ .iban .t{grid-column:1/-1}
+ .iban code{text-align:start}
+ .goal100{grid-template-columns:minmax(0,1fr)}
+ .searchpill{flex-wrap:wrap;padding:14px 16px}.searchpill .q{flex:1 1 100%}.searchpill .copy{flex:1 1 100%;justify-content:center}
+ .trust{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;width:100%}.trust i{display:none}.trust div{flex-direction:column;align-items:flex-start;gap:6px;line-height:1.4}
+ .goal100 p{max-width:none}
+ .endcta{grid-template-columns:minmax(0,1fr)}
+ .endcta .btn{width:100%}
+ .foot-grid{grid-template-columns:minmax(0,1fr)}
+ .hdon.btn-ghost{display:none}
+ .hdon.btn-primary{min-height:44px;padding:0 14px;font-size:14px;gap:6px}
+ .f1{inset-inline-start:2%;top:10%}.f2{inset-inline-end:2%;bottom:6%}
+ .tabs{width:100%}.tab{flex:1;padding:0 8px;font-size:14px}
+ .stmt{font-size:19px;line-height:1.95}
+ .rtabs{width:100%}.rtab{flex:1 1 auto;padding:0 6px;font-size:14px}
+ .float{padding:10px 12px;gap:10px}.float .fi{width:36px;height:36px}.float b{font-size:17px}.float span{font-size:12px}
+ .lic-top img{width:80px;height:80px}.lic-top h3{font-size:17px}.qrrow img{width:80px;height:80px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none !important;scroll-behavior:auto !important}.mq,.grow,.float,.play span{animation:none !important}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 12 5.6 5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2zM22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></g></symbol>
+  <symbol id="i-circle" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="4" r="1.6"/><circle cx="12" cy="20" r="1.6"/><circle cx="4" cy="12" r="1.6"/><circle cx="20" cy="12" r="1.6"/><circle cx="6.3" cy="6.3" r="1.6"/><circle cx="17.7" cy="17.7" r="1.6"/><circle cx="17.7" cy="6.3" r="1.6"/><circle cx="6.3" cy="17.7" r="1.6"/></g></symbol>
+  <symbol id="i-teacher" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="7" r="3.5"/><path d="M2 21v-1.5A5.5 5.5 0 0 1 7.5 14h1A5.5 5.5 0 0 1 14 19.5V21"/><path d="M14 4h8v8h-5"/></g></symbol>
+  <symbol id="i-mem" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6.5a2.5 2.5 0 0 0 0 5H19"/><path d="m9 10 2 2 4-4"/></g></symbol>
+  <symbol id="i-rev" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></g></symbol>
+  <symbol id="i-star" viewBox="-10 -10 20 20"><path d="M0-10Q2.8-2.8 10 0Q2.8 2.8 0 10Q-2.8 2.8-10 0Q-2.8-2.8 0-10Z" fill="currentColor"/></symbol>
+  <symbol id="i-star8" viewBox="-12 -12 24 24"><g fill="currentColor"><rect x="-8" y="-8" width="16" height="16"/><rect x="-8" y="-8" width="16" height="16" transform="rotate(45)"/></g></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></g></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5L20 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></g></symbol>
+  <symbol id="i-mosque" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V11c0-2.5 3-4 7-7 4 3 7 4.5 7 7v10"/><path d="M10 21v-4a2 2 0 0 1 4 0v4"/></g></symbol>
+  <symbol id="i-house" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V21H3z"/><path d="M9 21v-6h6v6"/></g></symbol>
+  <symbol id="i-student" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></g></symbol>
+  <symbol id="i-waqf" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V12"/><path d="M12 12C12 7 8 4 4 4c0 5 3 8 8 8Z"/><path d="M12 15c0-4 3-7 8-7 0 4-3 7-8 7Z"/></g></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></g></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13a1 1 0 0 0 1.5.9l10-6.5a1 1 0 0 0 0-1.7l-10-6.6A1 1 0 0 0 8 5.5Z" fill="currentColor"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></g></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4l7.2 9.6L4.4 20h1.6l5.9-5.5L16 20h4l-7.5-10L19 4h-1.6l-5.6 5.2L8 4Z" fill="currentColor"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></g></symbol>
+  <symbol id="i-yt" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></g></symbol>
+  <symbol id="i-tt" viewBox="0 0 24 24"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5M14 3c.5 2.5 2.5 4.5 5 4.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-snap" viewBox="0 0 24 24"><path d="M12 3c3 0 5 2.2 5 5v2.5l1.8-.6c.6 0 .9.7.4 1.1-.6.5-1.6.8-2.2 1 .6 2 2.2 3.4 3.8 3.9-.3.9-1.7 1-2.6 1.2-.2.5-.2 1.2-.8 1.2-1 0-2-.6-3.4.3-.9.6-1.7 1.4-2 1.4s-1.1-.8-2-1.4c-1.4-.9-2.4-.3-3.4-.3-.6 0-.6-.7-.8-1.2-.9-.2-2.3-.3-2.6-1.2 1.6-.5 3.2-1.9 3.8-3.9-.6-.2-1.6-.5-2.2-1-.5-.4-.2-1.1.4-1.1L7 10.5V8c0-2.8 2-5 5-5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.6-4.7A8.5 8.5 0 1 1 8 19.6Z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.3-2-1-1 .8c-1-.4-1.8-1.2-2.2-2.2l.8-1-1-2Z"/></g></symbol>
+ </defs>
+</svg>
+
+<header class="top" id="top">
+ <div class="wrap bar">
+  <a href="#" aria-label="جمعية وحي — الرئيسية"><img class="logo" src="assets/logo.webp" alt="شعار جمعية وحي" width="99" height="62"></a>
+  <nav class="nav" aria-label="القائمة الرئيسية">
+   <a class="navlink hide-l" href="#" aria-current="page">الرئيسية</a>
+   <a class="navlink" href="#about">عن الجمعية</a>
+   <a class="navlink" href="#programs">برامجنا</a>
+   <a class="navlink" href="#numbers">أرقامنا</a>
+   <a class="navlink" href="#governance">الحوكمة</a>
+   <div class="dd" id="repdd"><button class="navlink" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="repmenu">التقارير<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="ddm" id="repmenu" role="menu"><a href="#reports" data-rep="annual" role="menuitem">التقارير السنوية</a><a href="#reports" data-rep="quarterly" role="menuitem">التقارير ربع السنوية</a><a href="#reports" data-rep="monthly" role="menuitem">التقارير الشهرية</a><a href="#reports" data-rep="programs" role="menuitem">تقارير البرامج</a></div></div>
+   <a class="navlink" href="#news">الأخبار</a>
+   <a class="navlink" href="#contact">تواصل معنا</a>
+  </nav>
+  <div class="hact">
+   <a class="btn btn-ghost hdon" href="#monthly">الاستقطاع الشهري</a>
+   <a class="btn btn-primary hdon" href="https://donate.thfezmaysaan.org.sa/"><svg class="ico"><use href="#i-heart"/></svg>تبرّع الآن</a>
+   <button class="iconbtn" id="menuBtn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="mnav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path id="menuIco" d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+ </div>
+ <nav class="mnav" id="mnav" aria-label="قائمة الجوال"><div>
+  <a href="#about">عن الجمعية</a>
+  <a href="#programs">برامجنا</a>
+  <a href="#numbers">أرقامنا</a>
+  <a href="#monthly">الاستقطاع الشهري</a>
+  <a href="#governance">الحوكمة</a>
+  <div class="msub"><span>التقارير</span><a href="#reports" data-rep="annual">السنوية</a><a href="#reports" data-rep="quarterly">ربع السنوية</a><a href="#reports" data-rep="monthly">الشهرية</a><a href="#reports" data-rep="programs">البرامج</a></div>
+  <a href="#news">الأخبار</a>
+  <a href="#contact">تواصل معنا</a>
+  <a href="https://donate.thfezmaysaan.org.sa/" style="color:var(--teal);font-weight:600">تبرّع الآن</a>
+ </div></nav>
+</header>
+
+<main>
+<!-- ===================== HERO ===================== -->
+<section class="hero" aria-labelledby="h1">
+ <div class="hero-bg" aria-hidden="true"><div class="pat"></div><div class="halo"></div><div id="sparks"></div></div>
+ <div class="wrap hero-grid">
+  <div class="hero-text">
+   <span class="eyebrow"><span class="dia"></span><span class="lg">الجمعية الخيرية لتحفيظ القرآن الكريم بمحافظة ميسان</span><span class="sm">جمعية تحفيظ القرآن الكريم بميسان</span></span>
+   <h1 class="h1" id="h1"><span class="ln">نصنع جيلًا <em>قرآنيًا</em></span><span class="ln">آيةً بعد آية</span></h1>
+   <p class="lead">جمعية وحي جمعية أهلية تأسست عام <span class="num">1435</span>هـ، تعلّم كتاب الله تعالى حفظًا وتلاوةً وتجويدًا في حلقات رجالية ودور نسائية، حضوريًا في محافظة ميسان وقراها وعن بُعد، بعمل مؤسسي متقن.</p>
+   <div class="ctas">
+    <a class="btn btn-primary" href="https://donate.thfezmaysaan.org.sa/"><svg class="ico"><use href="#i-heart"/></svg>ساهم في الأجر</a>
+    <a class="btn btn-ghost" href="#monthly">اشترك في الاستقطاع الشهري<svg class="ico arrow"><use href="#i-arrow"/></svg></a>
+   </div>
+   <div class="trust">
+    <div><b class="num">305</b>طالبًا وطالبة</div><i></i>
+    <div><b class="num">21</b>حلقة قرآنية</div><i></i>
+    <div><b class="num">3149</b>رقم الترخيص</div>
+   </div>
+  </div>
+  <div class="visual">
+   <div class="arch">
+    <div class="arch-in"><img id="heroImg" src="assets/img/hero.webp" alt="طالب يقرأ القرآن على الرحل في المسجد ضمن المجمع الصيفي لجمعية وحي" width="899" height="1240" fetchpriority="high"></div>
+    <svg class="arch-line" viewBox="0 0 1000 1250" preserveAspectRatio="none" aria-hidden="true">
+     <path id="archLine" d="M-22 1262L-22 556C-22 236 214 128 500 -26C786 128 1022 236 1022 556L1022 1262" fill="none" stroke="#e1b84a" stroke-width="5" vector-effect="non-scaling-stroke" pathLength="1" stroke-dasharray="1 1"/>
+    </svg>
+   </div>
+   <div class="float f1"><span class="fi" style="background:var(--mint);color:var(--teal)"><svg class="ico"><use href="#i-mem"/></svg></span><div><b class="num">1,661</b><span>وجهًا حُفظ في أكتوبر</span></div></div>
+   <div class="float f2"><span class="fi" style="background:var(--gold-l);color:var(--gold-d)"><svg class="ico"><use href="#i-star8"/></svg></span><div><b><span class="num">8</span> خاتمات</b><span>لكتاب الله في 2025م</span></div></div>
+  </div>
+ </div>
+</section>
+
+<!-- ===================== VERSES BAND ===================== -->
+<div class="band" aria-label="أحاديث عن فضل القرآن">
+ <div class="mq" id="mq"><div class="mq-g">
+  <span class="mq-i"><q>خيرُكم من تعلّم القرآنَ وعلّمه</q><small>رواه البخاري</small></span><svg class="mq-s"><use href="#i-star8"/></svg>
+  <span class="mq-i"><q>اقرؤوا القرآنَ فإنه يأتي يومَ القيامة شفيعًا لأصحابه</q><small>رواه مسلم</small></span><svg class="mq-s"><use href="#i-star8"/></svg>
+  <span class="mq-i"><q>أحبُّ الأعمال إلى الله تعالى أدومُها وإن قلّ</q><small>رواه مسلم</small></span><svg class="mq-s"><use href="#i-star8"/></svg>
+ </div></div>
+</div>
+
+<!-- ===================== ABOUT ===================== -->
+<section class="sec" id="about">
+ <div class="wrap">
+  <div class="about-grid">
+   <div>
+    <span class="kicker rv"><span class="dia"></span>من نحن</span>
+    <p class="stmt" id="stmt">جمعية وحي جمعية أهلية مرخّصة من المركز الوطني لتنمية القطاع غير الربحي برقم <span class="num hl">3149</span>، تعمل تحت إشراف وزارة الشؤون الإسلامية والدعوة والإرشاد، وتخدم كتاب الله تعالى تعليمًا وتحفيظًا وتصحيحًا لتلاوته لجميع فئات المجتمع.</p>
+    <div class="facts">
+     <div class="fact rvc"><span class="fi"><svg class="ico"><use href="#i-cal"/></svg></span><div><b>تأسست عام <span class="num">1435</span>هـ</b><span>وترخيصها ساري حتى <span class="num">2031</span>م</span></div></div>
+     <div class="fact rvc"><span class="fi"><svg class="ico"><use href="#i-pin"/></svg></span><div><b>في ميسان وعن بُعد</b><span>حضوريًا في المحافظة وقراها، وعن بُعد</span></div></div>
+     <div class="fact rvc"><span class="fi"><svg class="ico"><use href="#i-house"/></svg></span><div><b>رجالي ونسائي</b><span>حلقات للطلاب ودور نسائية للطالبات</span></div></div>
+     <div class="fact rvc"><span class="fi"><svg class="ico"><use href="#i-shield"/></svg></span><div><b>حوكمة <span class="num">97.30%</span></b><span>نتيجة تقييم عام <span class="num">2024</span>م</span></div></div>
+    </div>
+   </div>
+   <div class="vm">
+    <div class="vm-card rvc">
+     <svg class="bgarch" viewBox="0 0 420 520" aria-hidden="true"><path d="M20 520V260C20 150 120 110 210 20 300 110 400 150 400 260V520" fill="none" stroke="#e1b84a" stroke-width="10"/></svg>
+     <h3><svg class="ico"><use href="#i-star8"/></svg>رؤيتنا</h3>
+     <p>التميز في تعليم كتاب الله تعالى بأفضل الوسائل، من خلال عمل مؤسسي متقن.</p>
+    </div>
+    <div class="vm-card alt rvc">
+     <h3><svg class="ico"><use href="#i-star8"/></svg>رسالتنا</h3>
+     <p>الإبداع في تعليم كتاب الله تعالى بإتقان، والتربية به، ونقل الخبرة إلى الغير لصناعة جيل قرآني.</p>
+    </div>
+   </div>
+  </div>
+  <div class="goals" id="goals">
+   <h3 class="rv">أهدافنا</h3>
+   <span class="goal"><i class="num">1</i>تحفيظ القرآن الكريم</span>
+   <span class="goal"><i class="num">2</i>تصحيح تلاوة القرآن الكريم</span>
+   <span class="goal"><i class="num">3</i>العناية بتعليم تجويد القرآن الكريم</span>
+   <span class="goal"><i class="num">4</i>غرس تعظيم كتاب الله تعالى لدى المجتمع</span>
+   <span class="goal"><i class="num">5</i>العناية بحفاظ القرآن الكريم وتشجيعهم</span>
+   <span class="goal"><i class="num">6</i>إعداد المعلمين والمعلمات لحلقات القرآن الكريم</span>
+   <span class="goal"><i class="num">7</i>التعليم المتخصص لتلاوة القرآن وتحفيظه للفئات الاجتماعية</span>
+  </div>
+ </div>
+</section>
+
+<!-- ===================== NUMBERS ===================== -->
+<section class="sec numbers" id="numbers" aria-labelledby="numH">
+ <div class="pat2" aria-hidden="true"></div>
+ <div class="wrap" style="position:relative">
+  <div class="shead">
+   <div>
+    <span class="kicker"><span class="dia"></span><span>أرقام شهر أكتوبر <span class="num">2026</span>م</span></span>
+    <h2 class="h2" id="numH">في كل شهر…<br class="m"> آياتٌ تُحفظ وقلوبٌ تُعمر</h2>
+   </div>
+   <div class="tabs" role="tablist" aria-label="اختر القسم">
+    <button class="tab" role="tab" aria-selected="true" data-k="all">الإجمالي</button>
+    <button class="tab" role="tab" aria-selected="false" data-k="men">الرجالي</button>
+    <button class="tab" role="tab" aria-selected="false" data-k="women">النسائي</button>
+   </div>
+  </div>
+  <div class="nboard" id="nboard"></div>
+  <div class="src"><span>المصدر: تقرير أرقام شهر أكتوبر <span class="num">2026</span>م — جمعية وحي</span><a href="assets/docs/wahy-october-2026.pdf" target="_blank" rel="noopener">عرض التقرير<svg class="ico arrow" style="width:16px;height:16px"><use href="#i-arrow"/></svg></a></div>
+
+  <div class="harvest">
+   <div class="hh"><span class="ti"><svg class="ico" style="width:24px;height:24px"><use href="#i-star8"/></svg></span><div><h3>حصاد عام <span class="num">2025</span>م</h3><span>في حلقات الجمعية الرجالية والنسائية</span></div></div>
+   <div class="hgrid">
+    <div class="hv"><b class="num" data-n="8">8</b><span>خاتمات لكتاب الله</span></div>
+    <div class="hv"><b class="num" data-n="240">240</b><span>طالبًا وطالبة</span></div>
+    <div class="hv"><b class="num" data-n="8104">8,104</b><span>وجهًا محفوظًا</span></div>
+    <div class="hv"><b class="num" data-n="10155">10,155</b><span>وجهًا مراجَعًا</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- ===================== PROGRAMS ===================== -->
+<section class="sec programs" id="programs">
+ <div class="wrap">
+  <div class="shead">
+   <div>
+    <span class="kicker rv"><span class="dia"></span>برامجنا</span>
+    <h2 class="h2 rv">من الحلقة اليومية إلى المجامع المكثفة</h2>
+   </div>
+   <p class="lead rv">برامج على مدار العام تخدم الصغار والكبار، البنين والبنات، والمقيمين من الجاليات.</p>
+  </div>
+  <div class="pgrid">
+   <article class="card prog">
+    <div class="pimg"><img src="assets/img/p-halaqat.webp" alt="طلاب في حلقة تحفيظ داخل المسجد" loading="lazy" width="852" height="639"><span class="tag">طوال العام</span></div>
+    <div class="pbody"><h3>حلقات تحفيظ القرآن الكريم</h3><p>حلقات يومية للحفظ والمراجعة والتجويد بإشراف معلمين متخصصين.</p>
+     <div class="pfig"><span><b class="num">7</b>حلقات رجالية</span><span><b class="num">65</b>طالبًا</span></div></div>
+   </article>
+   <article class="card prog women">
+    <div class="pimg"><div class="houses"><span><i></i>دار حفصة بنت عمر</span><span><i></i>دار فاطمة بنت أسد</span><span><i></i>دار أم حكيم</span><span><i></i>المقرأة الإلكترونية</span></div></div>
+    <div class="pbody"><h3>الدور النسائية والمقرأة الإلكترونية</h3><p>دور نسائية لتحفيظ الطالبات ومقرأة إلكترونية تصل لمن لا تتمكن من الحضور.</p>
+     <div class="pfig"><span><b class="num">14</b>حلقة</span><span><b class="num">240</b>طالبة</span></div></div>
+   </article>
+   <article class="card prog">
+    <div class="pimg"><img src="assets/img/p-summer.webp" alt="طالب يقرأ في المصحف خلال المجمع الصيفي" loading="lazy" width="900" height="675"><span class="tag"><span class="num">1448</span>هـ</span></div>
+    <div class="pbody"><h3>المجمع الصيفي</h3><p>من <span class="num">27</span> محرم إلى <span class="num">16</span> صفر: حفظ ومراجعة وتصحيح تلاوة وسرد.</p>
+     <div class="pfig"><span><b class="num">122</b>طالبًا وطالبة</span><span><b class="num">511</b>وجهًا محفوظًا</span><span><b class="num">47</b>جزءًا سردًا</span></div></div>
+   </article>
+   <article class="card prog">
+    <div class="pimg"><img src="assets/img/p-ramadan.webp" alt="حلقات المجمع الرمضاني في جامع التعاون بميسان" loading="lazy" width="757" height="567"><span class="tag">رمضان <span class="num">1447</span>هـ</span></div>
+    <div class="pbody"><h3>المجمع الرمضاني</h3><p><span class="num">16</span> يومًا في جامع التعاون بميسان لاستثمار الشهر الكريم في الحفظ والمراجعة.</p>
+     <div class="pfig"><span><b class="num">62</b>مستفيدًا</span><span><b class="num">280</b>وجهًا محفوظًا</span></div></div>
+   </article>
+   <article class="card prog">
+    <div class="pimg"><img src="assets/img/p-tashih.webp" alt="معلم يصحح تلاوة طالب" loading="lazy" width="747" height="996" style="object-position:50% 30%"><span class="tag">الربع الأول <span class="num">2026</span>م</span></div>
+    <div class="pbody"><h3>تصحيح التلاوة وسورة الفاتحة</h3><p>حلقات لتصحيح التلاوة في رمضان، وبرنامج خاص لتصحيح قراءة سورة الفاتحة.</p>
+     <div class="pfig"><span><b class="num">112</b>مستفيدًا من تصحيح الفاتحة</span><span><b class="num">74</b>في تصحيح التلاوة</span></div></div>
+   </article>
+   <article class="card prog">
+    <div class="pimg"><img src="assets/img/p-itqan.webp" alt="مستفيدون من برنامج إتقان الحزب الأخير للجاليات" loading="lazy" width="754" height="566"><span class="tag">عشر ذي الحجة</span></div>
+    <div class="pbody"><h3>إتقان الحزب الأخير للجاليات</h3><p>تصحيح تلاوة الحزب الأخير للجاليات المقيمة، في مقر الجمعية وأكثر من <span class="num">40</span> جولة ميدانية.</p>
+     <div class="pfig"><span><b class="num">167</b>مستفيدًا</span><span><b class="num">9</b>أيام</span></div></div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<!-- ===================== GALLERY ===================== -->
+<section class="gallery" aria-label="صور من حلقات الجمعية">
+ <div class="grow" id="g1"></div>
+ <div class="grow rev" id="g2"></div>
+ <p class="gcap"><svg class="ico" style="color:var(--gold)"><use href="#i-star8"/></svg>لقطات حقيقية من حلقات الجمعية ومجامعها</p>
+</section>
+
+<!-- ===================== KHATIMAT ===================== -->
+<section class="sec khatm" aria-labelledby="kh">
+ <div class="pat2" aria-hidden="true"></div>
+ <div id="ksparks" aria-hidden="true"></div>
+ <div class="wrap kgrid">
+  <div class="kbig">
+   <svg viewBox="0 0 300 300" aria-hidden="true"><circle cx="150" cy="150" r="140" fill="none" stroke="rgba(225,184,74,.25)" stroke-width="2"/><circle id="kring" cx="150" cy="150" r="140" fill="none" stroke="#e1b84a" stroke-width="5" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="0" transform="rotate(-90 150 150)"/><g transform="translate(150 10)" fill="#e1b84a"><rect x="-8" y="-8" width="16" height="16"/><rect x="-8" y="-8" width="16" height="16" transform="rotate(45)"/></g></svg>
+   <b class="num" id="kNum">8</b>
+  </div>
+  <div>
+   <span class="kicker"><span class="dia"></span>الخاتمات</span>
+   <h2 class="h2" id="kh">ثماني خاتمات لكتاب الله<br>في عام <span class="num">2025</span>م</h2>
+   <p class="lead">ثمرة سنواتٍ من المتابعة اليومية، وصبر المعلمات، ودعم المحسنين. كل خاتمة قصة بدأت بآية.</p>
+   <div class="kchips"><span><b class="num">3</b>دار حفصة بنت عمر</span><span><b class="num">2</b>دار فاطمة بنت أسد</span><span><b class="num">3</b>المقرأة الإلكترونية</span></div>
+   <p class="dua">اللهم اجعل القرآن ربيع قلوبهم ونور صدورهم</p>
+  </div>
+ </div>
+</section>
+
+<!-- ===================== MONTHLY ===================== -->
+<section class="sec monthly" id="monthly" aria-labelledby="mh">
+ <div class="wrap mgrid">
+  <div class="rvc">
+   <div class="phone">
+    <div class="screen">
+     <video id="mvid" src="assets/monthly.mp4" poster="assets/img/monthly-poster.jpg" playsinline preload="none"></video>
+     <button class="play" id="mplay" type="button" aria-label="شاهد طريقة الاستقطاع الشهري"><span><svg width="30" height="30"><use href="#i-play"/></svg></span><em>شاهد الطريقة في دقيقة</em></button>
+    </div>
+   </div>
+  </div>
+  <div>
+   <span class="badge100 rv"><b class="num">100</b> ريال × <b class="num">100</b> مستقطع</span>
+   <h2 class="h2 rv" id="mh">كن من المئة…<br>أجرٌ يجري لك كل شهر</h2>
+   <p class="lead rv" style="margin-top:12px">قليلٌ دائم يصنع حُفّاظًا لكتاب الله. اجعل لك استقطاعًا شهريًا ثابتًا من راتبك لجمعية وحي عبر تطبيق مصرف الراجحي، في أقل من دقيقة.</p>
+   <ol class="steps" id="steps">
+    <li><span>افتح <b>«الأوامر المستديمة»</b> في تطبيق الراجحي</span></li>
+    <li><span>اختر <b>«أمر مستديم جديد»</b></span></li>
+    <li><span>اختر <b>«جمعية خيرية»</b> وابحث عن اسم الجمعية</span></li>
+    <li><span>حدّد المبلغ واجعل التكرار <b>«شهري»</b></span></li>
+    <li><span>اضغط <b>«تأكيد»</b>… وصرت شريكًا في كل آية تُحفظ</span></li>
+   </ol>
+   <div class="searchpill rvc">
+    <div class="q"><small>اسم الجمعية في تطبيق الراجحي</small><span id="rname">جمعية تحفيظ القران بميسان</span></div>
+    <button class="copy" type="button" data-copy="جمعية تحفيظ القران بميسان"><svg class="ico" style="width:18px;height:18px"><use href="#i-copy"/></svg>نسخ الاسم</button>
+   </div>
+   <div class="goal100 rvc">
+    <div class="dots" id="dots" aria-hidden="true"></div>
+    <p><b>هدفنا <span class="num">100</span> مستقطع</b>بمبلغ <span class="num">100</span> ريال شهريًا لكلٍّ منهم، دعمًا ثابتًا لحلقات القرآن.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- ===================== SUPPORT ===================== -->
+<section class="sec" id="support" aria-labelledby="sh">
+ <div class="wrap">
+  <div class="shead">
+   <div>
+    <span class="kicker rv"><span class="dia"></span>ساهم معنا</span>
+    <h2 class="h2 rv" id="sh">مشاريع تنتظر دعمك</h2>
+   </div>
+   <p class="lead rv">اختر ما يناسبك من الكفالات عبر موقع جمع التبرعات، أو حوّل مباشرة إلى حسابات الجمعية.</p>
+  </div>
+  <div class="sgrid">
+   <div class="projects">
+    <a class="card proj rvc" href="https://donate.thfezmaysaan.org.sa/"><span class="pi"><svg class="ico" style="width:26px;height:26px"><use href="#i-circle"/></svg></span><h3>كفالة حلقة</h3><p>تكفل حلقة كاملة بمعلمها وطلابها وما تحتاجه.</p><span class="more">اكفل حلقة<svg class="ico arrow" style="width:16px;height:16px"><use href="#i-arrow"/></svg></span></a>
+    <a class="card proj rvc" href="https://donate.thfezmaysaan.org.sa/"><span class="pi"><svg class="ico" style="width:26px;height:26px"><use href="#i-house"/></svg></span><h3>كفالة دار نسائية</h3><p>تدعم دارًا نسائية لتحفيظ الطالبات القرآن الكريم.</p><span class="more">اكفل دارًا<svg class="ico arrow" style="width:16px;height:16px"><use href="#i-arrow"/></svg></span></a>
+    <a class="card proj rvc" href="https://donate.thfezmaysaan.org.sa/"><span class="pi"><svg class="ico" style="width:26px;height:26px"><use href="#i-student"/></svg></span><h3>كفالة طالب أو طالبة</h3><p>ترافق رحلة طالب في الحفظ حتى يختم كتاب الله.</p><span class="more">اكفل طالبًا<svg class="ico arrow" style="width:16px;height:16px"><use href="#i-arrow"/></svg></span></a>
+    <a class="card proj rvc" href="https://donate.thfezmaysaan.org.sa/"><span class="pi"><svg class="ico" style="width:26px;height:26px"><use href="#i-teacher"/></svg></span><h3>كفالة معلم أو معلمة</h3><p>تُعين معلمًا يُقرئ أجيالًا، وأجر تعليمه يمتد.</p><span class="more">اكفل معلمًا<svg class="ico arrow" style="width:16px;height:16px"><use href="#i-arrow"/></svg></span></a>
+    <a class="card proj wide rvc" href="https://donate.thfezmaysaan.org.sa/"><span class="pi"><svg class="ico" style="width:26px;height:26px"><use href="#i-waqf"/></svg></span><div><h3>دعم الوقف</h3><p>نسعى إلى وقف يحقق الاستدامة المالية للجمعية، صدقة جارية لا ينقطع أجرها.</p></div></a>
+   </div>
+   <div class="bank rvc">
+    <div class="bank-h"><h3>حسابات الجمعية</h3><span>مصرف الراجحي</span></div>
+    <div class="iban"><span class="t">الحساب العام</span><code>SA49 8000 0382 6080 1021 1223</code><button class="copy" type="button" data-copy="SA4980000382608010211223" aria-label="نسخ آيبان الحساب العام"><svg class="ico" style="width:18px;height:18px"><use href="#i-copy"/></svg></button></div>
+    <div class="iban"><span class="t">الكفالات</span><code>SA81 8000 0382 6080 1023 1114</code><button class="copy" type="button" data-copy="SA8180000382608010231114" aria-label="نسخ آيبان حساب الكفالات"><svg class="ico" style="width:18px;height:18px"><use href="#i-copy"/></svg></button></div>
+    <div class="iban"><span class="t">الأوقاف</span><code>SA73 8000 0382 6080 1023 1064</code><button class="copy" type="button" data-copy="SA7380000382608010231064" aria-label="نسخ آيبان حساب الأوقاف"><svg class="ico" style="width:18px;height:18px"><use href="#i-copy"/></svg></button></div>
+    <div class="iban"><span class="t">الزكاة</span><code>SA06 8000 0382 6080 1023 1106</code><button class="copy" type="button" data-copy="SA0680000382608010231106" aria-label="نسخ آيبان حساب الزكاة"><svg class="ico" style="width:18px;height:18px"><use href="#i-copy"/></svg></button></div>
+    <div class="qrrow"><img src="assets/img/qr-donate.png" alt="رمز الاستجابة لموقع جمع التبرعات" width="96" height="96" loading="lazy"><div><b>موقع جمع التبرعات</b><span class="num" style="display:block">donate.thfezmaysaan.org.sa</span><span>امسح الرمز وتبرّع بأمان</span></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- ===================== GOVERNANCE ===================== -->
+<section class="sec gov" id="governance" aria-labelledby="gh">
+ <div class="wrap">
+  <div class="shead">
+   <div>
+    <span class="kicker rv"><span class="dia"></span>الحوكمة والشفافية</span>
+    <h2 class="h2 rv" id="gh">أمانة نُحاسب أنفسنا عليها</h2>
+   </div>
+   <p class="lead rv">نتائج تقييم الحوكمة من المركز الوطني لتنمية القطاع غير الربحي، وتقاريرنا متاحة للجميع.</p>
+  </div>
+  <div class="ggrid">
+   <div class="card rings rvc">
+    <div class="ring big" data-v="97.30">
+     <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" fill="none" stroke="#e5efea" stroke-width="11"/><circle class="rf" cx="60" cy="60" r="52" fill="none" stroke="#1f5254" stroke-width="11" stroke-linecap="round" pathLength="100" stroke-dasharray="97.3 100" stroke-dashoffset="0"/></svg>
+     <div class="rv"><b class="num">97.30%</b><span>النتيجة العامة <span class="num">2024</span>م</span></div>
+    </div>
+    <div class="subrings">
+     <div class="sr"><div class="ring" data-v="97.75"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="none" stroke="#e5efea" stroke-width="14"/><circle class="rf" cx="60" cy="60" r="50" fill="none" stroke="#2e8c7d" stroke-width="14" stroke-linecap="round" pathLength="100" stroke-dasharray="97.75 100"/></svg><div class="rv"><b class="num">97.75%</b></div></div><div><h4>الامتثال والالتزام</h4><span>معيار الامتثال للأنظمة واللوائح</span></div></div>
+     <div class="sr"><div class="ring" data-v="100"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="none" stroke="#e5efea" stroke-width="14"/><circle class="rf" cx="60" cy="60" r="50" fill="none" stroke="#e1b84a" stroke-width="14" stroke-linecap="round" pathLength="100" stroke-dasharray="100 100"/></svg><div class="rv"><b class="num">100%</b></div></div><div><h4>الشفافية والإفصاح</h4><span>الدرجة الكاملة في معيار الإفصاح</span></div></div>
+     <div class="sr"><div class="ring" data-v="95.50"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="none" stroke="#e5efea" stroke-width="14"/><circle class="rf" cx="60" cy="60" r="50" fill="none" stroke="#163b3d" stroke-width="14" stroke-linecap="round" pathLength="100" stroke-dasharray="95.5 100"/></svg><div class="rv"><b class="num">95.50%</b></div></div><div><h4>السلامة المالية</h4><span>معيار سلامة الإدارة المالية</span></div></div>
+    </div>
+   </div>
+   <div class="card lic rvc">
+    <div class="lic-top"><img src="assets/img/qr-license.png" alt="رمز التحقق من ترخيص جمع التبرعات" width="112" height="112" loading="lazy"><div><h3>ترخيص جمع التبرعات</h3><p>امسح الرمز للتحقق عبر منصة المركز الوطني لتنمية القطاع غير الربحي.</p></div></div>
+    <div class="lic-list">
+     <div><span>رقم ترخيص الجمعية</span><b class="num">3149</b></div>
+     <div><span>الرقم الوطني الموحد</span><b class="num">7009227070</b></div>
+     <div><span>صلاحية الترخيص</span><b>حتى <span class="num">25-10-2031</span>م</b></div>
+     <div class="sup"><span>جهات الإشراف</span><b>المركز الوطني لتنمية القطاع غير الربحي</b><b>وزارة الشؤون الإسلامية والدعوة والإرشاد</b></div>
+    </div>
+    <a class="liclink" href="assets/docs/wahy-license-certificate.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><span>شهادة ترخيص الجمعية</span><svg class="ico arrow"><use href="#i-arrow"/></svg></a>
+   </div>
+  </div>
+  <div class="rephead" id="reports">
+   <h3 class="rv">التقارير</h3>
+   <div class="rtabs rv" role="tablist" aria-label="أقسام التقارير">
+    <button class="rtab" type="button" role="tab" id="rt-annual" data-k="annual" aria-controls="rp-annual" aria-selected="true">السنوية</button>
+    <button class="rtab" type="button" role="tab" id="rt-quarterly" data-k="quarterly" aria-controls="rp-quarterly" aria-selected="false" tabindex="-1">ربع السنوية</button>
+    <button class="rtab" type="button" role="tab" id="rt-monthly" data-k="monthly" aria-controls="rp-monthly" aria-selected="false" tabindex="-1">الشهرية</button>
+    <button class="rtab" type="button" role="tab" id="rt-programs" data-k="programs" aria-controls="rp-programs" aria-selected="false" tabindex="-1">البرامج</button>
+   </div>
+  </div>
+  <div class="reports" role="tabpanel" id="rp-annual" aria-labelledby="rt-annual">
+   <a class="card rep" href="assets/docs/wahy-annual-report-2025.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>التقرير السنوي <span class="num">2025</span>م</b><span><span class="num">24</span> صفحة</span></div></a>
+   <a class="card rep" href="assets/docs/wahy-financial-statements-2025.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>القوائم المالية <span class="num">2025</span>م</b><span>مع تقرير المراجع المستقل</span></div></a>
+   <a class="card rep" href="assets/docs/wahy-operational-plan.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>الخطة التشغيلية <span class="num">2026</span>م</b><span>أهداف ومؤشرات العام</span></div></a>
+   <a class="card rep" href="https://thfezmaysaan.org.sa/wp-content/uploads/2025/09/التقرير-السنوي.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>التقرير السنوي <span class="num">2024</span>م</b><span>إحصاءات العام <span class="num">1446</span>هـ</span></div></a>
+   <a class="card rep" href="https://thfezmaysaan.org.sa/wp-content/uploads/2025/09/التحفيظ-بميسان-2024م.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>القوائم المالية <span class="num">2024</span>م</b><span>مع تقرير المراجع المستقل</span></div></a>
+   <a class="card rep" href="https://thfezmaysaan.org.sa/wp-content/uploads/2025/09/الاحصائيات-لعام-2024م.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>إحصاءات الأنشطة <span class="num">2024</span>م</b><span>أنشطة الجمعية خلال العام</span></div></a>
+  </div>
+  <div class="reports" role="tabpanel" id="rp-quarterly" aria-labelledby="rt-quarterly" hidden>
+   <a class="card rep" href="assets/docs/wahy-q1-2026.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>إحصاءات الربع الأول <span class="num">2026</span>م</b><span>الحلقات والمعلمون والمستفيدون</span></div></a>
+  </div>
+  <div class="reports" role="tabpanel" id="rp-monthly" aria-labelledby="rt-monthly" hidden>
+   <a class="card rep" href="assets/docs/wahy-october-2026.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>أرقام شهر أكتوبر <span class="num">2026</span>م</b><span>الطلاب والحلقات والأوجه المحفوظة</span></div></a>
+  </div>
+  <div class="reports" role="tabpanel" id="rp-programs" aria-labelledby="rt-programs" hidden>
+   <a class="card rep" href="assets/docs/wahy-summer-camp-1448.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>تقرير المجمع الصيفي</b><span><span class="num">1448</span>هـ</span></div></a>
+   <a class="card rep" href="assets/docs/wahy-ramadan-camp-1447.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>تقرير المجمع الرمضاني</b><span><span class="num">1447</span>هـ</span></div></a>
+   <a class="card rep" href="assets/docs/wahy-itqan-1447.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>تقرير إتقان الحزب الأخير</b><span><span class="num">1447</span>هـ</span></div></a>
+  </div>
+ </div>
+</section>
+
+<!-- ===================== NEWS ===================== -->
+<section class="sec" id="news" aria-labelledby="nh">
+ <div class="wrap">
+  <div class="shead">
+   <div>
+    <span class="kicker rv"><span class="dia"></span>أخبار الجمعية</span>
+    <h2 class="h2 rv" id="nh">آخر المستجدات</h2>
+   </div>
+   <a class="btn btn-ghost rv" href="https://thfezmaysaan.org.sa/news/">كل الأخبار<svg class="ico arrow"><use href="#i-arrow"/></svg></a>
+  </div>
+  <div class="ngrid">
+   <a class="card ncard rvc" href="assets/docs/wahy-october-2026.pdf" target="_blank" rel="noopener">
+    <div class="nimg"><img src="assets/img/news-oct.webp" alt="إنفوجرافيك أرقام شهر أكتوبر 2026" loading="lazy" width="579" height="434"></div>
+    <div class="nb"><span class="chip">إحصاءات</span><h3>أرقام شهر أكتوبر <span class="num">2026</span>م: <span class="num">305</span> طالبًا وطالبة في <span class="num">21</span> حلقة</h3><p>حُفظ خلال الشهر <span class="num">1,661</span> وجهًا، وروجع <span class="num">4,547</span> وجهًا في القسمين الرجالي والنسائي.</p><span class="more">اقرأ التفاصيل<svg class="ico arrow" style="width:16px;height:16px"><use href="#i-arrow"/></svg></span></div>
+   </a>
+   <a class="card ncard rvc" href="assets/docs/wahy-summer-camp-1448.pdf" target="_blank" rel="noopener">
+    <div class="nimg"><img src="assets/img/g02.webp" alt="طالب في المجمع الصيفي" loading="lazy" style="object-position:50% 30%"></div>
+    <div class="nb"><span class="chip">برامج</span><h3>اختتام المجمع الصيفي لعام <span class="num">1448</span>هـ</h3><p><span class="num">122</span> طالبًا وطالبة، و<span class="num">47</span> جزءًا سردًا.</p><span class="more">التقرير الختامي<svg class="ico arrow" style="width:16px;height:16px"><use href="#i-arrow"/></svg></span></div>
+   </a>
+   <a class="card ncard rvc" href="https://thfezmaysaan.org.sa/news/">
+    <div class="nimg"><img src="assets/news-jobs.webp" alt="إعلان وظائف جمعية وحي" loading="lazy"></div>
+    <div class="nb"><span class="chip">الوظائف</span><h3>تعلن الجمعية عن وظائف شاغرة</h3><span class="more">اقرأ الخبر<svg class="ico arrow" style="width:16px;height:16px"><use href="#i-arrow"/></svg></span></div>
+   </a>
+  </div>
+
+  <div class="endcta rvc" style="margin-top:clamp(48px,6vw,72px)">
+   <svg class="bgarch" viewBox="0 0 420 520" aria-hidden="true"><path d="M20 520V260C20 150 120 110 210 20 300 110 400 150 400 260V520" fill="none" stroke="#e1b84a" stroke-width="10"/><path d="M60 520V270C60 180 140 150 210 80 280 150 360 180 360 270V520" fill="none" stroke="#e1b84a" stroke-width="5"/></svg>
+   <div style="position:relative"><h2>كن سببًا في حكايةٍ قادمة</h2><p>كل ريال يصل إلى حلقة، وكل حلقة تُخرج حافظًا بإذن الله.</p></div>
+   <a class="btn btn-gold" href="https://donate.thfezmaysaan.org.sa/" style="position:relative"><svg class="ico"><use href="#i-heart"/></svg>تبرّع الآن</a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="foot" id="contact">
+ <div class="wrap foot-grid">
+  <div class="fcol first">
+   <span class="plate"><img src="assets/logo.webp" alt="شعار جمعية وحي" width="99" height="62"></span>
+   <p class="fabout">الجمعية الخيرية لتحفيظ القرآن الكريم بمحافظة ميسان «وحي»، جمعية أهلية مرخّصة برقم <span class="num">3149</span> من المركز الوطني لتنمية القطاع غير الربحي، وتعمل تحت إشراف وزارة الشؤون الإسلامية والدعوة والإرشاد.</p>
+   <div class="social">
+    <a href="https://x.com/WAHYORG" aria-label="إكس"><svg><use href="#i-x"/></svg></a>
+    <a href="https://www.instagram.com/wahyorg" aria-label="إنستغرام"><svg><use href="#i-ig"/></svg></a>
+    <a href="https://www.youtube.com/@WAHYORG" aria-label="يوتيوب"><svg><use href="#i-yt"/></svg></a>
+    <a href="https://www.tiktok.com/@wahyorg" aria-label="تيك توك"><svg><use href="#i-tt"/></svg></a>
+    <a href="https://www.snapchat.com/add/wahyorg" aria-label="سناب شات"><svg><use href="#i-snap"/></svg></a>
+   </div>
+  </div>
+  <div class="fcol">
+   <h3>تواصل معنا</h3>
+   <a href="https://wa.me/966552292033"><svg class="ico"><use href="#i-wa"/></svg><span class="num">+966 55 229 2033</span></a>
+   <a href="mailto:info@thfezmaysaan.org.sa"><svg class="ico"><use href="#i-mail"/></svg><span class="num">info@thfezmaysaan.org.sa</span></a>
+   <span class="l"><svg class="ico"><use href="#i-pin"/></svg>محافظة ميسان — شارع الملك عبدالعزيز</span>
+  </div>
+  <div class="fcol">
+   <h3>الجمعية</h3>
+   <a href="#about">عن الجمعية</a>
+   <a href="#programs">برامجنا</a>
+   <a href="#numbers">أرقامنا</a>
+   <a href="https://thfezmaysaan.org.sa/wazaef/">الوظائف</a>
+  </div>
+  <div class="fcol">
+   <h3>الشفافية</h3>
+   <a href="#governance">الحوكمة</a>
+   <a href="#reports" data-rep="annual">التقارير والقوائم المالية</a>
+   <a href="#monthly">الاستقطاع الشهري</a>
+   <a href="https://donate.thfezmaysaan.org.sa/">موقع جمع التبرعات</a>
+  </div>
+ </div>
+ <div class="wrap copyr"><span>جميع الحقوق محفوظة لجمعية وحي © <span class="num">2026</span></span><span>الرقم الوطني الموحد <span class="num">7009227070</span></span></div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"><svg class="ico"><use href="#i-check"/></svg><span id="toastT">تم النسخ</span></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+(()=>{
+ const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+ const fmt=n=>Math.round(n).toLocaleString('en-US');
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+ // ---- header + menu
+ const top=$('#top'), btn=$('#menuBtn'), mnav=$('#mnav'), ico=$('#menuIco');
+ const setMenu=o=>{mnav.classList.toggle('open',o);btn.setAttribute('aria-expanded',String(o));ico.setAttribute('d',o?'M6 6l12 12M18 6 6 18':'M4 7h16M4 12h16M4 17h16');};
+ btn.addEventListener('click',()=>setMenu(!mnav.classList.contains('open')));
+ mnav.addEventListener('click',e=>{ const a=e.target.closest('a'); if(!a) return; const h=a.getAttribute('href');
+  if(h&&h.startsWith('#')&&h.length>1){ e.preventDefault(); setMenu(false); // wait for the menu to collapse, then scroll (the collapse shifts the page)
+   setTimeout(()=>{ const t=document.querySelector(h); if(t) t.scrollIntoView({behavior:'smooth'}); history.replaceState(null,'',h); },380); }
+  else setMenu(false); });
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false);});
+ // reports dropdown (desktop) + category tabs
+ const dd=$('#repdd'), ddb=dd.querySelector('button');
+ const setDD=o=>{dd.classList.toggle('open',o);ddb.setAttribute('aria-expanded',String(o));};
+ ddb.addEventListener('click',e=>{e.stopPropagation();setDD(!dd.classList.contains('open'));});
+ document.addEventListener('click',e=>{if(!dd.contains(e.target))setDD(false);});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')setDD(false);});
+ const rtabs=[...document.querySelectorAll('.rtab')];
+ const setRep=(k,focus)=>{ rtabs.forEach(t=>{ const on=t.dataset.k===k; t.setAttribute('aria-selected',String(on)); t.tabIndex=on?0:-1; const pn=document.getElementById('rp-'+t.dataset.k); if(on&&pn.hidden){pn.hidden=false;pn.classList.remove('in');void pn.offsetWidth;pn.classList.add('in');} else if(!on) pn.hidden=true; if(on&&focus) t.focus(); }); };
+ rtabs.forEach((t,i)=>{ t.addEventListener('click',()=>setRep(t.dataset.k)); t.addEventListener('keydown',e=>{ const d=e.key==='ArrowLeft'?1:e.key==='ArrowRight'?-1:0; if(!d) return; e.preventDefault(); setRep(rtabs[(i+d+rtabs.length)%rtabs.length].dataset.k,true); }); });
+ document.querySelectorAll('[data-rep]').forEach(a=>a.addEventListener('click',()=>{ setRep(a.dataset.rep); setDD(false); if(dd.contains(a)){dd.classList.add('shut');a.blur();} }));
+ dd.addEventListener('mouseleave',()=>dd.classList.remove('shut'));
+ const hm=location.hash.match(/^#r-(annual|quarterly|monthly|programs)$/);
+ if(hm){ setRep(hm[1]); requestAnimationFrame(()=>$('#reports').scrollIntoView()); }
+ const onScroll=()=>top.classList.toggle('scrolled',scrollY>8); addEventListener('scroll',onScroll,{passive:true}); onScroll();
+
+ // ---- hero sparkles
+ const SP=[[6,16,.9,1],[14,72,.5,.7],[30,30,.7,.8],[44,86,.35,.6],[50,10,.6,.9],[64,60,.8,1.1],[76,22,.4,.6],[88,78,.7,.8],[94,40,.3,.5],[36,58,.25,.5],[22,92,.55,.7],[58,94,.45,.6]];
+ $('#sparks').innerHTML=SP.map(([x,y,d,s])=>`<svg class="spark" data-d="${d}" style="inset-inline-start:${x}%;top:${y}%;scale:${s};opacity:${(0.35+d*0.5).toFixed(2)}"><use href="#i-star"/></svg>`).join('');
+
+ // ---- verses marquee: duplicate group for a seamless loop
+ const mq=$('#mq'); mq.appendChild(mq.firstElementChild.cloneNode(true)); mq.lastElementChild.setAttribute('aria-hidden','true');
+
+ // ---- gallery rows
+ const G=Array.from({length:12},(_,i)=>`assets/img/g${String(i+1).padStart(2,'0')}.webp`);
+ const row=(list,hidden)=>`<div class="gset"${hidden?' aria-hidden="true"':''}>${list.map(s=>`<img src="${s}" alt="${hidden?'':'من حلقات جمعية وحي'}" height="440">`).join('')}</div>`;
+ const A=G.slice(0,6).concat(G.slice(6,8)), B=G.slice(6).concat(G.slice(0,2));
+ $('#g1').innerHTML=row(A)+row(A,1); $('#g2').innerHTML=row(B)+row(B,1);
+
+ // ---- numbers with tabs (October 2026 report)
+ const M=[
+  {ic:'i-users', l:{all:'طالبًا وطالبة',men:'طالبًا',women:'طالبة'}, m:65, w:240},
+  {ic:'i-circle',l:{all:'حلقة قرآنية',men:'حلقات قرآنية',women:'حلقة قرآنية'}, m:7, w:14},
+  {ic:'i-teacher',l:{all:'معلمًا ومعلمة',men:'معلمين',women:'معلمة'}, m:3, w:12},
+  {ic:'i-mem',   l:{all:'وجهًا محفوظًا',men:'وجهًا محفوظًا',women:'أوجه محفوظة'}, m:352, w:1309},
+  {ic:'i-rev',   l:{all:'وجهًا مراجَعًا',men:'وجهًا مراجَعًا',women:'وجهًا مراجَعًا'}, m:1336, w:3211}
+ ];
+ const board=$('#nboard');
+ board.innerHTML=M.map((d,i)=>`<article class="ntile${i===0?' feat':''}">
+  <div class="nt-h"><span class="ti"><svg class="ico" style="width:24px;height:24px"><use href="#${d.ic}"/></svg></span><span class="nl">${d.l.all}</span></div>
+  <b class="num nv">${fmt(d.m+d.w)}</b>
+  ${i===0?'<p class="note">يحفظون كتاب الله ويراجعونه كل يوم في الحلقات الرجالية والدور النسائية.</p>':''}
+  <div class="split" aria-hidden="true"><i class="sm"></i><i class="sw"></i></div>
+  <div class="legend"><span class="lm"><i class="dot m"></i>${i===0?'القسم الرجالي':'رجالي'} <b class="num">${fmt(d.m)}</b></span><span class="lw"><i class="dot w"></i>${i===0?'القسم النسائي':'نسائي'} <b class="num">${fmt(d.w)}</b></span></div>
+ </article>`).join('');
+ const T=$$('#nboard .ntile').map(t=>({nv:t.querySelector('.nv'),nl:t.querySelector('.nl'),sm:t.querySelector('.sm'),sw:t.querySelector('.sw'),lm:t.querySelector('.lm'),lw:t.querySelector('.lw')}));
+ const countTo=(el,to,dur=1.1)=>{ const from=+el.dataset.cur||0; el.dataset.cur=to;
+   if(reduce||!window.gsap||!dur){el.textContent=fmt(to);return;}
+   const o={v:from}; gsap.to(o,{v:to,duration:dur,ease:'power2.out',onUpdate:()=>el.textContent=fmt(o.v)}); };
+ let mode='all';
+ const setMode=(k,dur=.8)=>{ mode=k; M.forEach((d,i)=>{ const t=T[i], tot=d.m+d.w;
+   countTo(t.nv, k==='all'?tot:(k==='men'?d.m:d.w), dur); t.nl.textContent=d.l[k];
+   t.sm.style.width=`calc(${(d.m/tot*100).toFixed(2)}% - 2px)`; t.sw.style.width=`calc(${(d.w/tot*100).toFixed(2)}% - 2px)`;
+   t.sm.style.opacity=k==='women'?.25:1; t.sw.style.opacity=k==='men'?.25:1;
+   t.lm.classList.toggle('dim',k==='women'); t.lw.classList.toggle('dim',k==='men'); }); };
+ $$('.tab').forEach(t=>t.addEventListener('click',()=>{ $$('.tab').forEach(x=>x.setAttribute('aria-selected',String(x===t))); setMode(t.dataset.k); }));
+
+ // ---- 100 dots
+ $('#dots').innerHTML=Array.from({length:100},()=>'<i></i>').join('');
+
+ // ---- copy
+ const toast=$('#toast'), toastT=$('#toastT'); let tt;
+ const showToast=m=>{toastT.textContent=m;toast.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('show'),1800);};
+ const copyText=async s=>{ try{ await navigator.clipboard.writeText(s); return true;}catch(e){ const ta=document.createElement('textarea'); ta.value=s; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); let ok=false; try{ok=document.execCommand('copy');}catch(_){} ta.remove(); return ok; } };
+ $$('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{ const ok=await copyText(b.dataset.copy); showToast(ok?(b.dataset.copy.startsWith('SA')?'تم نسخ رقم الآيبان':'تم نسخ اسم الجمعية'):'تعذّر النسخ، انسخه يدويًا'); }));
+
+ // ---- video
+ const v=$('#mvid'), pl=$('#mplay');
+ pl.addEventListener('click',()=>{ v.controls=true; v.play(); pl.classList.add('hide'); });
+ v.addEventListener('ended',()=>{ pl.classList.remove('hide'); v.controls=false; });
+
+ // ---- about statement words
+ const stmt=$('#stmt');
+ { // split into word spans with real spaces between them (so justify works); keep "3149،" together
+  const toks=[]; let cur=[];
+  const flush=()=>{ if(cur.length){toks.push(cur);cur=[];} };
+  [...stmt.childNodes].forEach(n=>{
+   if(n.nodeType===3){ n.textContent.split(/(\s+)/).forEach(part=>{ if(!part) return; if(/^\s+$/.test(part)) flush(); else cur.push(document.createTextNode(part)); }); }
+   else cur.push(n);
+  });
+  flush();
+  const f=document.createDocumentFragment();
+  toks.forEach((t,i)=>{ const w=document.createElement('span'); w.className='w'; t.forEach(x=>w.appendChild(x)); f.appendChild(w); if(i<toks.length-1) f.appendChild(document.createTextNode(' ')); });
+  stmt.textContent=''; stmt.appendChild(f);
+ }
+
+ // ---- khatimat sparkles
+ $('#ksparks').innerHTML=Array.from({length:14},(_,i)=>`<svg class="kspark" style="left:${(8+i*6.5)%96}%;top:${(18+i*37)%78}%"><use href="#i-star"/></svg>`).join('');
+
+ if(!window.gsap||!window.ScrollTrigger||reduce){ setMode('all',0); return; }
+ gsap.registerPlugin(ScrollTrigger);
+
+ // hero intro
+ gsap.set('#archLine',{attr:{'stroke-dashoffset':1}});
+ const tl=gsap.timeline({defaults:{ease:'power3.out'}});
+ tl.from('.hero-text > *',{y:28,autoAlpha:0,duration:.8,stagger:.09})
+   .from('.arch',{y:36,autoAlpha:0,scale:.95,duration:1.1},'-=.75')
+   .to('#archLine',{attr:{'stroke-dashoffset':0},duration:1.6,ease:'power2.inOut'},'-=.6')
+   .from('.float',{y:24,autoAlpha:0,scale:.9,duration:.7,stagger:.15},'-=1.1')
+   .from('.spark',{scale:0,autoAlpha:0,duration:.6,stagger:.04},'-=.9');
+ gsap.fromTo('#heroImg',{scale:1.12},{scale:1,duration:2.4,ease:'power2.out'});
+ // hero scroll parallax
+ const hs={trigger:'.hero',start:'top top',end:'bottom top',scrub:true};
+ gsap.to('.pat',{y:140,ease:'none',scrollTrigger:hs});
+ gsap.to('.halo',{y:90,ease:'none',scrollTrigger:hs});
+ gsap.fromTo('#heroImg',{yPercent:-4},{yPercent:8,ease:'none',immediateRender:false,scrollTrigger:hs});
+ gsap.to('.f1',{y:-70,ease:'none',scrollTrigger:hs}); gsap.to('.f2',{y:-30,ease:'none',scrollTrigger:hs});
+ gsap.to('.hero-text',{y:-40,autoAlpha:.4,ease:'none',scrollTrigger:hs});
+ $$('.spark').forEach(s=>gsap.to(s,{y:-220*(+s.dataset.d),ease:'none',scrollTrigger:hs}));
+ // pointer parallax on desktop
+ gsap.matchMedia().add('(hover:hover) and (min-width:981px)',()=>{
+  const hero=$('.hero'), qs=$$('.spark').map(s=>[gsap.quickTo(s,'x',{duration:.9,ease:'power3'}),+s.dataset.d]);
+  const ax=gsap.quickTo('.arch','x',{duration:1.2,ease:'power3'}), ay=gsap.quickTo('.arch','y',{duration:1.2,ease:'power3'});
+  const move=e=>{const r=hero.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5; qs.forEach(([q,d])=>q(px*-40*d)); ax(px*-10); ay(py*-8);};
+  hero.addEventListener('pointermove',move); return()=>hero.removeEventListener('pointermove',move);
+ });
+
+ // generic reveals
+ $$('.rv').forEach(h=>gsap.from(h,{y:24,autoAlpha:0,duration:.7,ease:'power3.out',scrollTrigger:{trigger:h,start:'top 88%'}}));
+ gsap.set('.rvc',{y:36,autoAlpha:0});
+ ScrollTrigger.batch('.rvc',{start:'top 90%',onEnter:b=>gsap.to(b,{y:0,autoAlpha:1,duration:.8,stagger:.08,ease:'power3.out',overwrite:true})});
+ gsap.from('.goal',{y:16,autoAlpha:0,duration:.5,stagger:.06,ease:'power2.out',scrollTrigger:{trigger:'#goals',start:'top 86%'}});
+ // about words light up
+ gsap.fromTo('#stmt .w',{opacity:.15},{opacity:1,stagger:.06,ease:'none',scrollTrigger:{trigger:'#stmt',start:'top 82%',end:'bottom 52%',scrub:true}});
+
+ // numbers
+ T.forEach(t=>{t.nv.textContent='0';});
+ gsap.set('#nboard .ntile',{y:30,autoAlpha:0});
+ ScrollTrigger.create({trigger:'#nboard',start:'top 82%',once:true,onEnter:()=>{ gsap.to('#nboard .ntile',{y:0,autoAlpha:1,duration:.7,stagger:.08,ease:'power3.out'}); setMode(mode,1.4); }});
+ $$('.hv b').forEach(b=>{ const n=+b.dataset.n,o={v:0}; b.textContent='0'; gsap.to(o,{v:n,duration:1.4,ease:'power2.out',scrollTrigger:{trigger:b,start:'top 90%'},onUpdate:()=>b.textContent=fmt(o.v)}); });
+ gsap.from('.harvest',{y:24,autoAlpha:0,duration:.7,ease:'power2.out',scrollTrigger:{trigger:'.harvest',start:'top 90%'}});
+
+ // programs: arch photos rise
+ $$('.prog').forEach((c,i)=>{ gsap.from(c,{y:44,autoAlpha:0,duration:.8,delay:(i%3)*.08,ease:'power3.out',scrollTrigger:{trigger:c,start:'top 90%'}});
+   const im=c.querySelector('.pimg img'); if(im) gsap.fromTo(im,{scale:1.16},{scale:1,ease:'none',scrollTrigger:{trigger:c,start:'top bottom',end:'bottom 45%',scrub:true}}); });
+
+ // khatimat
+ gsap.set('#kring',{attr:{'stroke-dashoffset':1}});
+ ScrollTrigger.create({trigger:'.khatm',start:'top 70%',once:true,onEnter:()=>{
+  const k=$('#kNum'),o={v:0}; gsap.to(o,{v:8,duration:1.2,ease:'power2.out',onUpdate:()=>k.textContent=Math.round(o.v)});
+  gsap.to('#kring',{attr:{'stroke-dashoffset':0},duration:1.6,ease:'power2.inOut'});
+  gsap.from('.kbig',{scale:.8,autoAlpha:0,duration:.9,ease:'back.out(1.6)'});
+  gsap.from('.kchips span',{y:20,autoAlpha:0,duration:.5,stagger:.12,delay:.5,ease:'power2.out'});
+  $$('.kspark').forEach((s,i)=>gsap.fromTo(s,{scale:0,autoAlpha:0,rotate:0},{scale:1+(i%3)*.4,autoAlpha:.9,rotate:90,duration:.6,delay:.4+i*.06,ease:'back.out(2)',yoyo:true,repeat:1,repeatDelay:.8}));
+ }});
+ gsap.from('.dua',{autoAlpha:0,y:16,duration:.9,scrollTrigger:{trigger:'.dua',start:'top 92%'}});
+
+ // monthly
+ gsap.from('#steps li',{x:30,autoAlpha:0,duration:.55,stagger:.1,ease:'power2.out',scrollTrigger:{trigger:'#steps',start:'top 85%'}});
+ gsap.from('.phone',{rotate:-6,y:40,autoAlpha:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:'.phone',start:'top 85%'}});
+ const dots=$$('#dots i');
+ ScrollTrigger.create({trigger:'#dots',start:'top 88%',once:true,onEnter:()=>{
+  gsap.from(dots,{scale:0,duration:.35,stagger:{each:.008,from:'end'},ease:'back.out(2)'});
+  const wave=()=>{ const order=dots.map((d,i)=>[d,(i%20)+Math.floor(i/20)]).sort((a,b)=>b[1]-a[1]);
+   order.forEach(([d,k])=>{ gsap.delayedCall(k*.045,()=>{d.classList.add('on'); gsap.delayedCall(.5,()=>d.classList.remove('on'));}); }); };
+  wave(); setInterval(wave,4200);
+ }});
+
+ // governance rings
+ $$('.ring').forEach(r=>{ const c=r.querySelector('.rf'); const v=+r.dataset.v;
+  gsap.fromTo(c,{attr:{'stroke-dasharray':'0 100'}},{attr:{'stroke-dasharray':`${v} 100`},duration:1.6,ease:'power2.out',scrollTrigger:{trigger:r,start:'top 88%'}}); });
+
+ // footer
+ gsap.from('.foot-grid > *',{y:20,autoAlpha:0,duration:.6,stagger:.08,ease:'power2.out',scrollTrigger:{trigger:'.foot',start:'top 90%'}});
+})();
+</script>
+</body>
+</html>
