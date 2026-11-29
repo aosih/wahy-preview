@@ -109,14 +109,12 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
 
 /* ============ verses band ============ */
 .band{position:relative;background:var(--teal);color:#f3efe2;overflow:hidden;border-block:1px solid rgba(225,184,74,.35)}
-.mq{display:flex;width:max-content;animation:mq 46s linear infinite}
-.band:hover .mq{animation-play-state:paused}
-.mq-g{display:flex;align-items:center;gap:36px;padding-inline-end:36px;min-height:88px}
+.mq{display:flex;width:max-content;will-change:transform;backface-visibility:hidden}
+.mq-g{display:flex;flex:none;direction:rtl;align-items:center;gap:36px;padding-inline-end:36px;min-height:88px}
 .mq-i{display:flex;align-items:baseline;gap:14px;white-space:nowrap}
 .mq-i q{font:700 clamp(22px,2.3vw,28px)/1.6 'Amiri',serif;quotes:"«" "»"}
 .mq-i small{font-size:14px;color:var(--gold);font-weight:600}
 .mq-s{width:12px;height:12px;color:var(--gold);flex:none}
-@keyframes mq{to{transform:translateX(50%)}}
 
 /* ============ about ============ */
 .about-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,5vw,72px);align-items:start}
@@ -208,11 +206,11 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
 
 /* ============ gallery ============ */
 .gallery{padding-block:0 clamp(64px,9vw,112px);overflow:hidden}
-.grow{display:flex;width:max-content;animation:mq 70s linear infinite}
-.grow.rev{animation-direction:reverse;animation-duration:84s;margin-top:14px}
-.gallery:hover .grow{animation-play-state:paused}
-.gset{display:flex;gap:14px;padding-inline-end:14px}
-.gset img{height:clamp(170px,19vw,240px);width:auto;border-radius:18px;object-fit:cover;background:var(--mint)}
+.gwrap{overflow:hidden}
+.grow{display:flex;width:max-content;will-change:transform;backface-visibility:hidden}
+.grow.rev{margin-top:14px}
+.gset{display:flex;flex:none;gap:14px;padding-inline-end:14px}
+.gset img{height:clamp(170px,19vw,240px);width:auto;flex:none;border-radius:18px;object-fit:cover;background:var(--mint)}
 .gcap{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:22px;font-size:14px;color:var(--muted)}
 
 /* ============ khatimat ============ */
@@ -447,7 +445,7 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
  .float{padding:10px 12px;gap:10px}.float .fi{width:36px;height:36px}.float b{font-size:17px}.float span{font-size:12px}
  .lic-top img{width:80px;height:80px}.lic-top h3{font-size:17px}.qrrow img{width:80px;height:80px}
 }
-@media (prefers-reduced-motion:reduce){*{transition:none !important;scroll-behavior:auto !important}.mq,.grow,.float,.play span{animation:none !important}}
+@media (prefers-reduced-motion:reduce){*{transition:none !important;scroll-behavior:auto !important}.float,.play span{animation:none !important}}
 </style>
 </head>
 <body>
@@ -551,7 +549,7 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
 </section>
 
 <!-- ===================== VERSES BAND ===================== -->
-<div class="band" aria-label="أحاديث عن فضل القرآن">
+<div class="band" dir="ltr" aria-label="أحاديث عن فضل القرآن">
  <div class="mq" id="mq"><div class="mq-g">
   <span class="mq-i"><q>خيرُكم من تعلّم القرآنَ وعلّمه</q><small>رواه البخاري</small></span><svg class="mq-s"><use href="#i-star8"/></svg>
   <span class="mq-i"><q>اقرؤوا القرآنَ فإنه يأتي يومَ القيامة شفيعًا لأصحابه</q><small>رواه مسلم</small></span><svg class="mq-s"><use href="#i-star8"/></svg>
@@ -675,8 +673,10 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
 
 <!-- ===================== GALLERY ===================== -->
 <section class="gallery" aria-label="صور من حلقات الجمعية">
- <div class="grow" id="g1"></div>
- <div class="grow rev" id="g2"></div>
+ <div class="gwrap" dir="ltr">
+  <div class="grow" id="g1"></div>
+  <div class="grow rev" id="g2"></div>
+ </div>
  <p class="gcap"><svg class="ico" style="color:var(--gold)"><use href="#i-star8"/></svg>لقطات حقيقية من حلقات الجمعية ومجامعها</p>
 </section>
 
@@ -936,14 +936,43 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
  const SP=[[6,16,.9,1],[14,72,.5,.7],[30,30,.7,.8],[44,86,.35,.6],[50,10,.6,.9],[64,60,.8,1.1],[76,22,.4,.6],[88,78,.7,.8],[94,40,.3,.5],[36,58,.25,.5],[22,92,.55,.7],[58,94,.45,.6]];
  $('#sparks').innerHTML=SP.map(([x,y,d,s])=>`<svg class="spark" data-d="${d}" style="inset-inline-start:${x}%;top:${y}%;scale:${s};opacity:${(0.35+d*0.5).toFixed(2)}"><use href="#i-star"/></svg>`).join('');
 
- // ---- verses marquee: duplicate group for a seamless loop
- const mq=$('#mq'); mq.appendChild(mq.firstElementChild.cloneNode(true)); mq.lastElementChild.setAttribute('aria-hidden','true');
-
- // ---- gallery rows
- const G=Array.from({length:12},(_,i)=>`assets/img/g${String(i+1).padStart(2,'0')}.webp`);
- const row=(list,hidden)=>`<div class="gset"${hidden?' aria-hidden="true"':''}>${list.map(s=>`<img src="${s}" alt="${hidden?'':'من حلقات جمعية وحي'}" height="440">`).join('')}</div>`;
- const A=G.slice(0,6).concat(G.slice(6,8)), B=G.slice(6).concat(G.slice(0,2));
- $('#g1').innerHTML=row(A)+row(A,1); $('#g2').innerHTML=row(B)+row(B,1);
+ // ---- marquees (verses band + gallery rows): moved in exact pixels by JS, not CSS % keyframes
+ //      (iOS Safari keeps a % transform resolved from before images/fonts load, which left empty gaps),
+ //      and each track gets enough copies to always cover the screen.
+ const GW=[303,326,194,277,193,272,352,250,363,347,352,352];
+ const G=GW.map((w,i)=>({s:`assets/img/g${String(i+1).padStart(2,'0')}.webp`,w}));
+ const gset=list=>`<div class="gset">${list.map(g=>`<img src="${g.s}" width="${g.w}" height="440" decoding="async" alt="من حلقات جمعية وحي">`).join('')}</div>`;
+ $('#g1').innerHTML=gset(G.slice(0,6).concat(G.slice(6,8)));
+ $('#g2').innerHTML=gset(G.slice(6).concat(G.slice(0,2)));
+ const loops=[
+  {el:$('#mq'),box:$('.band'),dir:1,speed:32},
+  {el:$('#g1'),box:$('.gallery'),dir:1,speed:15},
+  {el:$('#g2'),box:$('.gallery'),dir:-1,speed:12}
+ ].map(t=>{ const tpl=t.el.firstElementChild.cloneNode(true); tpl.setAttribute('aria-hidden','true'); tpl.querySelectorAll('img').forEach(im=>im.alt=''); return {...t,tpl,pos:0,W:0,on:false,hover:false}; });
+ const ldraw=t=>{ const x=t.dir>0?-(t.W-t.pos):-t.pos; t.el.style.transform=`translate3d(${x.toFixed(2)}px,0,0)`; };
+ const llayout=()=>loops.forEach(t=>{
+  const W=t.el.firstElementChild.getBoundingClientRect().width; if(!W) return;
+  if(t.W) t.pos=t.pos/t.W*W; t.W=W;
+  const need=Math.ceil(t.box.clientWidth/W)+1;
+  while(t.el.children.length<need) t.el.appendChild(t.tpl.cloneNode(true));
+  while(t.el.children.length>need) t.el.lastElementChild.remove();
+  ldraw(t);
+ });
+ llayout();
+ let lRT; addEventListener('resize',()=>{clearTimeout(lRT);lRT=setTimeout(llayout,120);});
+ addEventListener('load',llayout); document.fonts&&document.fonts.ready.then(llayout);
+ const hoverable=matchMedia('(hover:hover)').matches;
+ loops.forEach(t=>{
+  new IntersectionObserver(e=>{t.on=e[0].isIntersecting;}).observe(t.box);
+  if(hoverable){ t.box.addEventListener('mouseenter',()=>t.hover=true); t.box.addEventListener('mouseleave',()=>t.hover=false); }
+ });
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  let lLast=0;
+  const ltick=now=>{ const dt=Math.min(.064,(now-(lLast||now))/1000); lLast=now;
+   loops.forEach(t=>{ if(t.on&&!t.hover&&t.W){ t.pos=(t.pos+t.speed*dt)%t.W; ldraw(t); } });
+   requestAnimationFrame(ltick); };
+  requestAnimationFrame(ltick);
+ }
 
  // ---- numbers with tabs (October 2026 report)
  const M=[
