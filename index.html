@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>الجمعية الخيرية لتحفيظ القرآن الكريم بمحافظة ميسان (وحي)</title>
-<meta name="description" content="جمعية وحي — الجمعية الخيرية لتحفيظ القرآن الكريم بمحافظة ميسان، ترخيص رقم 3149. حلقات تحفيظ رجالية ودور نسائية، ومجامع صيفية ورمضانية، وبرامج تصحيح التلاوة.">
+<meta name="description" content="جمعية وحي — الجمعية الخيرية لتحفيظ القرآن الكريم بمحافظة ميسان، ترخيص رقم 3149. حلقات تحفيظ رجالية ودور نسائية، ومجمعات صيفية ورمضانية، وبرامج تصحيح التلاوة.">
 <meta name="theme-color" content="#1f5254">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -193,10 +193,10 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
 .pfig span{display:inline-flex;align-items:baseline;gap:6px;min-height:34px;padding:6px 12px;border-radius:10px;background:var(--mint);font-size:13px;font-weight:500;color:var(--teal)}
 .pfig b{font:700 16px/1 'Alexandria',sans-serif;color:var(--teal-d)}
 .women{background:linear-gradient(160deg,#4a3352 0%,#2e2238 100%);color:#efe7f1;border-color:transparent}
-.women .pimg{background:transparent;display:grid;place-items:center}
+.women .pimg{background:transparent;display:grid;place-items:center;aspect-ratio:auto;padding:58px 0 18px}
 .women .pimg::before{content:"";position:absolute;inset:0;background:url(assets/pattern.svg) 0 0/120px 120px;opacity:.55;mix-blend-mode:screen}
-.women .houses{position:relative;display:flex;flex-direction:column;gap:8px;width:78%}
-.women .houses span{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 14px;border-radius:12px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.14);font:600 15px/1.2 'Alexandria',sans-serif;color:#fff}
+.women .houses{position:relative;display:flex;flex-direction:column;gap:7px;width:78%}
+.women .houses span{display:flex;align-items:center;gap:10px;min-height:40px;padding:0 14px;border-radius:12px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.14);font:600 15px/1.2 'Alexandria',sans-serif;color:#fff}
 .women .houses span i{width:8px;height:8px;border-radius:2px;background:var(--gold);transform:rotate(45deg);flex:none}
 .women h3{color:#fff}.women p{color:#d8cbde}
 .women .pfig span{background:rgba(255,255,255,.1);color:#e9dcef}.women .pfig b{color:var(--gold)}
@@ -251,11 +251,11 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
 .searchpill .q small{display:block;font:500 12px/1.4 'IBM Plex Sans Arabic',sans-serif;color:#a9c5be}
 .copy{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:0;border-radius:12px;background:var(--gold);color:var(--teal-x);font:600 14px/1 'Alexandria',sans-serif;cursor:pointer;flex:none}
 .goal100{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;margin-top:22px;padding:18px 20px;border-radius:20px;background:rgba(255,255,255,.7);border:1px solid var(--line)}
-.dots{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:5px}
+.dots{display:grid;grid-template-columns:repeat(50,minmax(0,1fr));gap:2.5px}
 .dots i{aspect-ratio:1;border-radius:50%;background:var(--mint-2)}
 .dots i.on{background:var(--gold)}
-.goal100 p{font-size:14px;color:var(--muted);line-height:1.6;max-width:200px}
-.goal100 p b{display:block;font:800 22px/1.5 'Alexandria',sans-serif;color:var(--teal-d);white-space:nowrap}
+.goal100 p{font-size:14px;color:var(--muted);line-height:1.6;max-width:250px}
+.goal100 p b{display:block;font:800 clamp(19px,1.7vw,22px)/1.5 'Alexandria',sans-serif;color:var(--teal-d);white-space:nowrap}
 
 /* ============ support ============ */
 .sgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
@@ -388,6 +388,7 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
 .pols{grid-template-columns:repeat(4,minmax(0,1fr))}
 .pols .rep b{text-wrap:balance}
 .mnav .msub a.w{grid-column:1/-1}
+.jus{text-align:justify;text-align-last:start}
 /* ============ responsive ============ */
 @media (min-width:981px) and (max-width:1180px){.f2{inset-inline-start:auto;inset-inline-end:3%}}
 @media (max-width:1180px){.navlink{font-size:14px;padding:0 7px}.hide-l{display:none}.reports,.pols{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -528,7 +529,7 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
   <div class="hero-text">
    <span class="eyebrow"><span class="dia"></span><span class="en">الجمعية الخيرية لتحفيظ القرآن الكريم بمحافظة ميسان (وحي)</span></span>
    <h1 class="h1" id="h1"><span class="ln">نصنع جيلًا <em>قرآنيًا</em></span><span class="ln">آيةً بعد آية</span></h1>
-   <p class="lead">جمعية وحي جمعية أهلية تأسست عام <span class="num">1435</span>هـ، تعلّم كتاب الله تعالى حفظًا وتلاوةً وتجويدًا في حلقات رجالية ودور نسائية، حضوريًا في محافظة ميسان وعن بُعد، بعمل مؤسسي متقن.</p>
+   <p class="lead jus">جمعية وحي جمعية أهلية تأسست عام <span class="num">1435</span>هـ، تعلّم كتاب الله تعالى حفظًا وتلاوةً وتجويدًا في حلقات رجالية ودور نسائية، حضوريًا في محافظة ميسان وعن بُعد، بعمل مؤسسي متقن.</p>
    <div class="ctas">
     <a class="btn btn-primary" href="https://donate.thfezmaysaan.org.sa/"><svg class="ico"><use href="#i-heart"/></svg>ساهم في الأجر</a>
     <a class="btn btn-ghost" href="#monthly">اشترك في الاستقطاع الشهري<svg class="ico arrow"><use href="#i-arrow"/></svg></a>
@@ -571,7 +572,7 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
     <div class="facts">
      <div class="fact rvc"><span class="fi"><svg class="ico"><use href="#i-cal"/></svg></span><div><b>تأسست عام <span class="num">1435</span>هـ</b><span>وترخيصها ساري حتى <span class="num">2031</span>م</span></div></div>
      <div class="fact rvc"><span class="fi"><svg class="ico"><use href="#i-pin"/></svg></span><div><b>محافظة ميسان</b><span>مقر الجمعية</span></div></div>
-     <div class="fact rvc"><span class="fi"><svg class="ico"><use href="#i-house"/></svg></span><div><b>رجالي ونسائي</b><span>حلقات للطلاب ودور نسائية للطالبات</span></div></div>
+     <div class="fact rvc"><span class="fi"><svg class="ico"><use href="#i-house"/></svg></span><div><b>حلقات حضورية وعن بُعد</b><span>حلقات للطلاب ودور نسائية للطالبات</span></div></div>
      <div class="fact rvc"><span class="fi"><svg class="ico"><use href="#i-shield"/></svg></span><div><b>حوكمة <span class="num">97.30%</span></b><span>نتيجة تقييم عام <span class="num">2024</span>م</span></div></div>
     </div>
    </div>
@@ -636,7 +637,7 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
   <div class="shead">
    <div>
     <span class="kicker rv"><span class="dia"></span>برامجنا</span>
-    <h2 class="h2 rv">من الحلقة اليومية إلى المجامع المكثفة</h2>
+    <h2 class="h2 rv">من الحلقات اليومية إلى المجمعات المكثفة</h2>
    </div>
    <p class="lead rv">برامج على مدار العام تخدم الصغار والكبار، البنين والبنات، والمقيمين من الجاليات.</p>
   </div>
@@ -647,7 +648,7 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
      <div class="pfig"><span><b class="num">7</b>حلقات رجالية</span><span><b class="num">65</b>طالبًا</span></div></div>
    </article>
    <article class="card prog women">
-    <div class="pimg"><div class="houses"><span><i></i>دار حفصة بنت عمر</span><span><i></i>دار فاطمة بنت أسد</span><span><i></i>دار أم حكيم</span><span><i></i>المقرأة الإلكترونية</span></div></div>
+    <div class="pimg"><div class="houses"><span><i></i>دار حفصة بنت عمر</span><span><i></i>دار فاطمة بنت أسد</span><span><i></i>دار أم حكيم</span><span><i></i>دار أم سلمة</span><span><i></i>المقرأة الإلكترونية</span></div></div>
     <div class="pbody"><h3>الدور النسائية والمقرأة الإلكترونية</h3><p>دور نسائية لتحفيظ الطالبات ومقرأة إلكترونية تصل لمن لا تتمكن من الحضور.</p>
      <div class="pfig"><span><b class="num">14</b>حلقة</span><span><b class="num">240</b>طالبة</span></div></div>
    </article>
@@ -681,7 +682,7 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
   <div class="grow" id="g1"></div>
   <div class="grow rev" id="g2"></div>
  </div>
- <p class="gcap"><svg class="ico" style="color:var(--gold)"><use href="#i-star8"/></svg>لقطات حقيقية من حلقات الجمعية ومجامعها</p>
+ <p class="gcap"><svg class="ico" style="color:var(--gold)"><use href="#i-star8"/></svg>لقطات حقيقية من حلقات الجمعية ومجمعاتها</p>
 </section>
 
 <!-- ===================== KHATIMAT ===================== -->
@@ -715,9 +716,9 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
    </div>
   </div>
   <div>
-   <span class="badge100 rv"><b class="num">100</b> ريال × <b class="num">100</b> مستقطع</span>
-   <h2 class="h2 rv" id="mh">كن من المئة…<br>أجرٌ يجري لك كل شهر</h2>
-   <p class="lead rv" style="margin-top:12px">قليلٌ دائم يصنع حُفّاظًا لكتاب الله. اجعل لك استقطاعًا شهريًا ثابتًا من راتبك لجمعية وحي عبر تطبيق مصرف الراجحي، في أقل من دقيقة.</p>
+   <span class="badge100 rv"><b class="num">100</b> ريال × <b class="num">1000</b> مستقطع</span>
+   <h2 class="h2 rv" id="mh">كن من الألف…<br>أجرٌ يجري لك كل شهر</h2>
+   <p class="lead rv jus" style="margin-top:12px">قليلٌ دائم يصنع حُفّاظًا لكتاب الله. اجعل لك استقطاعًا شهريًا ثابتًا من راتبك لجمعية وحي عبر تطبيق مصرف الراجحي، في أقل من دقيقة.</p>
    <ol class="steps" id="steps">
     <li><span>افتح <b>«الأوامر المستديمة»</b> في تطبيق الراجحي</span></li>
     <li><span>اختر <b>«أمر مستديم جديد»</b></span></li>
@@ -731,7 +732,7 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
    </div>
    <div class="goal100 rvc">
     <div class="dots" id="dots" aria-hidden="true"></div>
-    <p><b>هدفنا <span class="num">100</span> مستقطع</b>بمبلغ <span class="num">100</span> ريال شهريًا لكلٍّ منهم، دعمًا ثابتًا لحلقات القرآن.</p>
+    <p><b>هدفنا <span class="num">1000</span> مستقطع</b>بمبلغ <span class="num">100</span> ريال شهريًا لكلٍّ منهم، دعمًا ثابتًا لحلقات القرآن.</p>
    </div>
   </div>
  </div>
@@ -825,7 +826,6 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
   <div class="reports" role="tabpanel" id="rp-annual" aria-labelledby="rt-annual">
    <a class="card rep" href="assets/docs/wahy-annual-report-2025.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>التقرير السنوي <span class="num">2025</span>م</b><span><span class="num">24</span> صفحة</span></div></a>
    <a class="card rep" href="assets/docs/wahy-financial-statements-2025.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>القوائم المالية <span class="num">2025</span>م</b><span>مع تقرير المراجع المستقل</span></div></a>
-   <a class="card rep" href="assets/docs/wahy-operational-plan.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>الخطة التشغيلية <span class="num">2026</span>م</b><span>أهداف ومؤشرات العام</span></div></a>
    <a class="card rep" href="https://thfezmaysaan.org.sa/wp-content/uploads/2025/09/التقرير-السنوي.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>التقرير السنوي <span class="num">2024</span>م</b><span>إحصاءات العام <span class="num">1446</span>هـ</span></div></a>
    <a class="card rep" href="https://thfezmaysaan.org.sa/wp-content/uploads/2025/09/التحفيظ-بميسان-2024م.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>القوائم المالية <span class="num">2024</span>م</b><span>مع تقرير المراجع المستقل</span></div></a>
    <a class="card rep" href="https://thfezmaysaan.org.sa/wp-content/uploads/2025/09/الاحصائيات-لعام-2024م.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>إحصاءات الأنشطة <span class="num">2024</span>م</b><span>أنشطة الجمعية خلال العام</span></div></a>
@@ -1024,8 +1024,8 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
    t.lm.classList.toggle('dim',k==='women'); t.lw.classList.toggle('dim',k==='men'); }); };
  $$('.tab').forEach(t=>t.addEventListener('click',()=>{ $$('.tab').forEach(x=>x.setAttribute('aria-selected',String(x===t))); setMode(t.dataset.k); }));
 
- // ---- 100 dots
- $('#dots').innerHTML=Array.from({length:100},()=>'<i></i>').join('');
+ // ---- 1000 dots (50 × 20): one per subscriber in the goal
+ $('#dots').innerHTML=Array.from({length:1000},()=>'<i></i>').join('');
 
  // ---- copy
  const toast=$('#toast'), toastT=$('#toastT'); let tt;
@@ -1119,9 +1119,9 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
  gsap.from('.phone',{rotate:-6,y:40,autoAlpha:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:'.phone',start:'top 85%'}});
  const dots=$$('#dots i');
  ScrollTrigger.create({trigger:'#dots',start:'top 88%',once:true,onEnter:()=>{
-  gsap.from(dots,{scale:0,duration:.35,stagger:{each:.008,from:'end'},ease:'back.out(2)'});
-  const wave=()=>{ const order=dots.map((d,i)=>[d,(i%20)+Math.floor(i/20)]).sort((a,b)=>b[1]-a[1]);
-   order.forEach(([d,k])=>{ gsap.delayedCall(k*.045,()=>{d.classList.add('on'); gsap.delayedCall(.5,()=>d.classList.remove('on'));}); }); };
+  gsap.from(dots,{scale:0,duration:.35,stagger:{amount:1.4,grid:[20,50],from:'end'},ease:'back.out(2)'});
+  const C=50, groups=[]; dots.forEach((d,i)=>{ const k=(i%C)+Math.floor(i/C); (groups[k]=groups[k]||[]).push(d); });
+  const wave=()=>{ const K=groups.length-1; groups.forEach((g,k)=>gsap.delayedCall((K-k)*.03,()=>{ g.forEach(d=>d.classList.add('on')); gsap.delayedCall(.45,()=>g.forEach(d=>d.classList.remove('on'))); })); };
   wave(); setInterval(wave,4200);
  }});
 
