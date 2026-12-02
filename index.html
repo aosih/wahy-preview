@@ -399,17 +399,19 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
 .lb-body{overflow:auto;background:var(--sand)}
 .lb-body img{display:block;width:100%;height:auto}
 .about-more{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,3vw,40px);margin-top:clamp(36px,5vw,56px);align-items:start}
-.mgr{display:grid;grid-template-columns:clamp(150px,15vw,190px) minmax(0,1fr);gap:clamp(18px,2.4vw,28px);align-items:center;padding:clamp(14px,1.6vw,18px)}
+.mgr{display:grid;grid-template-columns:clamp(104px,9.5vw,132px) minmax(0,1fr);gap:clamp(18px,2.4vw,28px);align-items:center;padding:clamp(14px,1.6vw,18px)}
 .mgr-ph{position:relative;aspect-ratio:4/5;border-radius:50% 50% 16px 16px/24% 24% 16px 16px;overflow:hidden;background:var(--mint);box-shadow:0 0 0 3px #fff,0 0 0 5px var(--gold)}
 .mgr-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
 .mgr-t b{display:block;margin-top:10px;text-wrap:balance;font:800 clamp(20px,2vw,26px)/1.45 'Alexandria',sans-serif;color:var(--teal-d)}
 .mgr-t p{margin-top:6px;font-size:15px;line-height:1.7;color:var(--muted);text-wrap:pretty}
+.mgr-deg{display:flex;align-items:center;gap:6px;margin-top:4px;font:600 14px/1.5 'Alexandria',sans-serif;color:var(--muted)}
+.mgr-deg .ico{width:18px;height:18px;color:var(--gold-d);flex:none}
 .mgr-tel{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:12px;padding:0 16px;border-radius:12px;background:var(--mint);color:var(--teal);font:700 15px/1 'Alexandria',sans-serif}
 .mgr-tel:hover{background:var(--teal);color:#fff}
 .adocs{display:grid;gap:12px}
 .adocs h3{font-size:18px;margin-bottom:2px}
 @media (max-width:980px){.about-more{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:640px){.mgr{grid-template-columns:118px minmax(0,1fr);gap:16px}.mgr-t p{font-size:14px}}
+@media (max-width:640px){.mgr{grid-template-columns:92px minmax(0,1fr);gap:14px}.mgr-t p{font-size:14px}}
 /* ============ responsive ============ */
 @media (min-width:981px) and (max-width:1180px){.f2{inset-inline-start:auto;inset-inline-end:3%}}
 @media (max-width:1180px){.navlink{font-size:14px;padding:0 7px}.hide-l{display:none}.reports,.pols{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -625,6 +627,7 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
     <div class="mgr-t">
      <span class="kicker"><span class="dia"></span>المسؤول التنفيذي</span>
      <b>أ. سعود أحمد الحارثي</b>
+     <span class="mgr-deg"><svg class="ico"><use href="#i-student"/></svg>الدرجة العلمية: ماجستير</span>
      <a class="mgr-tel" href="tel:+966558323903"><svg class="ico"><use href="#i-phone"/></svg><span class="num">055 832 3903</span></a>
     </div>
    </div>
