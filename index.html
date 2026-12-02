@@ -361,8 +361,16 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
 @media (hover:hover){.dd:not(.shut):hover .ddm{opacity:1;visibility:visible;translate:0 0}.dd:not(.shut):hover .chev{transform:rotate(180deg)}}
 .ddm a{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:10px;font-size:15px;font-weight:500;color:#2c3d3e;white-space:nowrap}
 .ddm a:hover,.ddm a:focus-visible{background:var(--cream);color:var(--teal-d)}
-.mnav .msub{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:12px 20px 16px;border-bottom:1px solid #f0e9da}
-.mnav .msub>span{grid-column:1/-1;font-size:16px;font-weight:500}
+.mnav .msub{border-bottom:1px solid #f0e9da}
+.mnav .mtog{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:0 20px;border:0;background:transparent;color:inherit;font:500 16px/1.4 'IBM Plex Sans Arabic',sans-serif;text-align:start;cursor:pointer}
+.mnav .mtog .pl{position:relative;width:28px;height:28px;flex:none;border-radius:8px;background:var(--mint)}
+.mnav .mtog .pl::before,.mnav .mtog .pl::after{content:"";position:absolute;inset:0;margin:auto;width:12px;height:2px;border-radius:2px;background:var(--teal);transition:transform .25s ease}
+.mnav .mtog .pl::after{transform:rotate(90deg)}
+.mnav .msub.open .mtog .pl::after{transform:rotate(0deg)}
+.mnav .mlist{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
+.mnav .msub.open .mlist{grid-template-rows:1fr}
+.mnav .mlist>div{overflow:hidden;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:0 20px;transition:padding .3s ease}
+.mnav .msub.open .mlist>div{padding-bottom:16px}
 .mnav .msub a{min-height:44px;justify-content:center;padding-inline:10px;border:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:12px;background:#fff;font-size:15px;color:var(--teal)}
 .rephead{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:28px}
 .rephead h3{font-size:clamp(20px,2vw,24px);line-height:1.5}
@@ -387,7 +395,7 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
 @media (max-width:440px){.eyebrow{border-radius:16px;font-size:13.5px;padding:7px 14px}}
 .pols{grid-template-columns:repeat(4,minmax(0,1fr))}
 .pols .rep b{text-wrap:balance}
-.mnav .msub a.w{grid-column:1/-1}
+.mnav .mlist a.w{grid-column:1/-1}
 .jus{text-align:justify;text-align-last:start}
 .lb{padding:0;border:0;border-radius:20px;width:min(560px,94vw);max-height:92vh;background:#fff;color:var(--ink);overflow:hidden;box-shadow:0 30px 80px rgba(15,44,45,.35)}
 .lb::backdrop{background:rgba(15,44,45,.62);backdrop-filter:blur(3px)}
@@ -532,12 +540,12 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
   </div>
  </div>
  <nav class="mnav" id="mnav" aria-label="قائمة الجوال"><div>
-  <div class="msub"><span>عن الجمعية</span><a href="#about">نبذة عن الجمعية</a><a href="#manager">المسؤول التنفيذي</a><a href="#aboutdocs">الخطة التشغيلية</a><a href="#aboutdocs">شهادة الترخيص</a></div>
+  <div class="msub"><button class="mtog" type="button" aria-expanded="false" aria-controls="mg-1">عن الجمعية<span class="pl" aria-hidden="true"></span></button><div class="mlist" id="mg-1"><div><a href="#about">نبذة عن الجمعية</a><a href="#manager">المسؤول التنفيذي</a><a href="#aboutdocs">الخطة التشغيلية</a><a href="#aboutdocs">شهادة الترخيص</a></div></div></div>
   <a href="#programs">برامجنا</a>
   <a href="#numbers">أرقامنا</a>
   <a href="#monthly">الاستقطاع الشهري</a>
-  <div class="msub"><span>الحوكمة</span><a href="#governance">تقييم الحوكمة</a><a href="#license">الترخيص</a><a class="w" href="#policies">السياسات واللوائح</a></div>
-  <div class="msub"><span>التقارير</span><a href="#reports" data-rep="annual">السنوية</a><a href="#reports" data-rep="quarterly">ربع السنوية</a><a href="#reports" data-rep="monthly">الشهرية</a><a href="#reports" data-rep="programs">البرامج</a></div>
+  <div class="msub"><button class="mtog" type="button" aria-expanded="false" aria-controls="mg-2">الحوكمة<span class="pl" aria-hidden="true"></span></button><div class="mlist" id="mg-2"><div><a href="#governance">تقييم الحوكمة</a><a href="#license">الترخيص</a><a class="w" href="#policies">السياسات واللوائح</a></div></div></div>
+  <div class="msub"><button class="mtog" type="button" aria-expanded="false" aria-controls="mg-3">التقارير<span class="pl" aria-hidden="true"></span></button><div class="mlist" id="mg-3"><div><a href="#reports" data-rep="annual">السنوية</a><a href="#reports" data-rep="quarterly">ربع السنوية</a><a href="#reports" data-rep="monthly">الشهرية</a><a href="#reports" data-rep="programs">البرامج</a></div></div></div>
   <a href="#news">الأخبار</a>
   <a href="#contact">تواصل معنا</a>
   <a href="https://donate.thfezmaysaan.org.sa/" style="color:var(--teal);font-weight:600">تبرّع الآن</a>
@@ -970,13 +978,16 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
 
  // ---- header + menu
  const top=$('#top'), btn=$('#menuBtn'), mnav=$('#mnav'), ico=$('#menuIco');
- const setMenu=o=>{mnav.classList.toggle('open',o);btn.setAttribute('aria-expanded',String(o));ico.setAttribute('d',o?'M6 6l12 12M18 6 6 18':'M4 7h16M4 12h16M4 17h16');};
+ const setMenu=o=>{ if(!o) mnav.querySelectorAll('.msub.open').forEach(g=>{g.classList.remove('open');g.querySelector('.mtog').setAttribute('aria-expanded','false');}); mnav.classList.toggle('open',o);btn.setAttribute('aria-expanded',String(o));ico.setAttribute('d',o?'M6 6l12 12M18 6 6 18':'M4 7h16M4 12h16M4 17h16');};
  btn.addEventListener('click',()=>setMenu(!mnav.classList.contains('open')));
  mnav.addEventListener('click',e=>{ const a=e.target.closest('a'); if(!a) return; const h=a.getAttribute('href');
   if(h&&h.startsWith('#')&&h.length>1){ e.preventDefault(); setMenu(false); // wait for the menu to collapse, then scroll (the collapse shifts the page)
    setTimeout(()=>{ const t=document.querySelector(h); if(t) t.scrollIntoView({behavior:'smooth'}); history.replaceState(null,'',h); },380); }
   else setMenu(false); });
  document.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false);});
+ mnav.querySelectorAll('.mtog').forEach(b=>b.addEventListener('click',()=>{ const g=b.parentElement, o=!g.classList.contains('open');
+  mnav.querySelectorAll('.msub.open').forEach(x=>{ if(x!==g){ x.classList.remove('open'); x.querySelector('.mtog').setAttribute('aria-expanded','false'); } });
+  g.classList.toggle('open',o); b.setAttribute('aria-expanded',String(o)); }));
  // reports dropdown (desktop) + category tabs
  // nav dropdowns (التقارير، الحوكمة)
  const dds=$$('.dd');
