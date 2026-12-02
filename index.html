@@ -389,6 +389,15 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
 .pols .rep b{text-wrap:balance}
 .mnav .msub a.w{grid-column:1/-1}
 .jus{text-align:justify;text-align-last:start}
+.lb{padding:0;border:0;border-radius:20px;width:min(560px,94vw);max-height:92vh;background:#fff;color:var(--ink);overflow:hidden;box-shadow:0 30px 80px rgba(15,44,45,.35)}
+.lb::backdrop{background:rgba(15,44,45,.62);backdrop-filter:blur(3px)}
+.lb[open]{display:flex;flex-direction:column;animation:repin .25s ease both}
+.lb-bar{display:flex;align-items:center;gap:12px;padding:10px 12px 10px 16px;border-bottom:1px solid var(--line)}
+.lb-bar b{flex:1;font:700 15px/1.5 'Alexandria',sans-serif;color:var(--teal-d)}
+.lb-bar a{font-size:14px;font-weight:600;color:var(--teal-2);white-space:nowrap}
+.lb-bar button{width:44px;height:44px;flex:none;display:grid;place-items:center;border:0;border-radius:12px;background:var(--cream);color:var(--teal);cursor:pointer}
+.lb-body{overflow:auto;background:var(--sand)}
+.lb-body img{display:block;width:100%;height:auto}
 /* ============ responsive ============ */
 @media (min-width:981px) and (max-width:1180px){.f2{inset-inline-start:auto;inset-inline-end:3%}}
 @media (max-width:1180px){.navlink{font-size:14px;padding:0 7px}.hide-l{display:none}.reports,.pols{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -834,7 +843,9 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
    <a class="card rep" href="assets/docs/wahy-q1-2026.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>إحصاءات الربع الأول <span class="num">2026</span>م</b><span>الحلقات والمعلمون والمستفيدون</span></div></a>
   </div>
   <div class="reports" role="tabpanel" id="rp-monthly" aria-labelledby="rt-monthly" hidden>
-   <a class="card rep" href="assets/docs/wahy-october-2026.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>أرقام شهر أكتوبر <span class="num">2026</span>م</b><span>الطلاب والحلقات والأوجه المحفوظة</span></div></a>
+   <a class="card rep" href="assets/docs/wahy-october-2026.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>أرقام شهر أكتوبر <span class="num">2026</span>م</b><span><span class="num">21</span> حلقة · <span class="num">305</span> طالبًا وطالبة</span></div></a>
+   <a class="card rep" href="assets/docs/wahy-september-2026.webp" target="_blank" rel="noopener" data-lb="أرقام شهر سبتمبر 2026م"><span class="ri">صورة</span><div><b>أرقام شهر سبتمبر <span class="num">2026</span>م</b><span><span class="num">20</span> حلقة · <span class="num">309</span> طالبًا وطالبة</span></div></a>
+   <a class="card rep" href="assets/docs/wahy-april-2026.webp" target="_blank" rel="noopener" data-lb="أرقام شهر أبريل 2026م"><span class="ri">صورة</span><div><b>أرقام شهر أبريل <span class="num">2026</span>م</b><span><span class="num">20</span> حلقة · <span class="num">267</span> طالبًا وطالبة</span></div></a>
   </div>
   <div class="reports" role="tabpanel" id="rp-programs" aria-labelledby="rt-programs" hidden>
    <a class="card rep" href="assets/docs/wahy-summer-camp-1448.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>تقرير المجمع الصيفي</b><span><span class="num">1448</span>هـ</span></div></a>
@@ -916,6 +927,7 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
  <div class="wrap copyr"><span>جميع الحقوق محفوظة لجمعية وحي © <span class="num">2026</span></span><span>الرقم الوطني الموحد <span class="num">7009227070</span></span></div>
 </footer>
 
+<dialog class="lb" id="lb" aria-label="عرض التقرير"><div class="lb-bar"><b id="lbT"></b><a id="lbO" href="#" target="_blank" rel="noopener">فتح بحجم كامل</a><button type="button" id="lbX" aria-label="إغلاق" autofocus><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><div class="lb-body"><img id="lbI" alt=""></div></dialog>
 <div class="toast" id="toast" role="status" aria-live="polite"><svg class="ico"><use href="#i-check"/></svg><span id="toastT">تم النسخ</span></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
@@ -950,6 +962,13 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
  const setRep=(k,focus)=>{ rtabs.forEach(t=>{ const on=t.dataset.k===k; t.setAttribute('aria-selected',String(on)); t.tabIndex=on?0:-1; const pn=document.getElementById('rp-'+t.dataset.k); if(on&&pn.hidden){pn.hidden=false;pn.classList.remove('in');void pn.offsetWidth;pn.classList.add('in');} else if(!on) pn.hidden=true; if(on&&focus) t.focus(); }); };
  rtabs.forEach((t,i)=>{ t.addEventListener('click',()=>setRep(t.dataset.k)); t.addEventListener('keydown',e=>{ const d=e.key==='ArrowLeft'?1:e.key==='ArrowRight'?-1:0; if(!d) return; e.preventDefault(); setRep(rtabs[(i+d+rtabs.length)%rtabs.length].dataset.k,true); }); });
  document.querySelectorAll('[data-rep]').forEach(a=>a.addEventListener('click',()=>setRep(a.dataset.rep)));
+ // image reports open in a lightbox (falls back to a new tab where <dialog> is missing)
+ const lb=$('#lb');
+ if(lb&&lb.showModal){
+  $$('[data-lb]').forEach(a=>a.addEventListener('click',e=>{ e.preventDefault(); $('#lbI').src=a.getAttribute('href'); $('#lbI').alt=a.dataset.lb; $('#lbT').textContent=a.dataset.lb; $('#lbO').href=a.getAttribute('href'); lb.showModal(); }));
+  $('#lbX').addEventListener('click',()=>lb.close());
+  lb.addEventListener('click',e=>{ if(e.target===lb) lb.close(); });
+ }
  const hm=location.hash.match(/^#r-(annual|quarterly|monthly|programs)$/);
  if(hm){ setRep(hm[1]); requestAnimationFrame(()=>$('#reports').scrollIntoView()); }
  const onScroll=()=>top.classList.toggle('scrolled',scrollY>8); addEventListener('scroll',onScroll,{passive:true}); onScroll();
