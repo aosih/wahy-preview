@@ -369,9 +369,9 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
 .mnav .msub.open .mtog .pl::after{transform:rotate(0deg)}
 .mnav .mlist{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
 .mnav .msub.open .mlist{grid-template-rows:1fr}
-.mnav .mlist>div{overflow:hidden;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:0 20px;transition:padding .3s ease}
+.mnav .mlist>div{overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr);gap:6px;padding:0 20px;transition:padding .3s ease}
 .mnav .msub.open .mlist>div{padding-bottom:16px}
-.mnav .msub a{min-height:44px;justify-content:center;padding-inline:10px;border:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:12px;background:#fff;font-size:15px;color:var(--teal)}
+.mnav .msub a{min-height:46px;justify-content:flex-start;padding-inline:16px;border:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:12px;background:#fff;font-size:15px;color:var(--teal)}
 .rephead{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:28px}
 .rephead h3{font-size:clamp(20px,2vw,24px);line-height:1.5}
 .rtabs{display:inline-flex;gap:4px;padding:5px;border-radius:16px;background:#fff;border:1px solid var(--line)}
@@ -395,7 +395,6 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
 @media (max-width:440px){.eyebrow{border-radius:16px;font-size:13.5px;padding:7px 14px}}
 .pols{grid-template-columns:repeat(4,minmax(0,1fr))}
 .pols .rep b{text-wrap:balance}
-.mnav .mlist a.w{grid-column:1/-1}
 .jus{text-align:justify;text-align-last:start}
 .lb{padding:0;border:0;border-radius:20px;width:min(560px,94vw);max-height:92vh;background:#fff;color:var(--ink);overflow:hidden;box-shadow:0 30px 80px rgba(15,44,45,.35)}
 .lb::backdrop{background:rgba(15,44,45,.62);backdrop-filter:blur(3px)}
@@ -406,7 +405,7 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
 .lb-bar button{width:44px;height:44px;flex:none;display:grid;place-items:center;border:0;border-radius:12px;background:var(--cream);color:var(--teal);cursor:pointer}
 .lb-body{overflow:auto;background:var(--sand)}
 .lb-body img{display:block;width:100%;height:auto}
-.about-more{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,3vw,40px);margin-top:clamp(36px,5vw,56px);align-items:start}
+.about-more{margin-top:clamp(36px,5vw,56px)}
 .mgr{display:grid;grid-template-columns:clamp(104px,9.5vw,132px) minmax(0,1fr);gap:clamp(18px,2.4vw,28px);align-items:center;padding:clamp(14px,1.6vw,18px)}
 .mgr-ph{position:relative;aspect-ratio:4/5;border-radius:50% 50% 16px 16px/24% 24% 16px 16px;overflow:hidden;background:var(--mint);box-shadow:0 0 0 3px #fff,0 0 0 5px var(--gold)}
 .mgr-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
@@ -416,9 +415,10 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
 .mgr-deg .ico{width:18px;height:18px;color:var(--gold-d);flex:none}
 .mgr-tel{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:12px;padding:0 16px;border-radius:12px;background:var(--mint);color:var(--teal);font:700 15px/1 'Alexandria',sans-serif}
 .mgr-tel:hover{background:var(--teal);color:#fff}
-.adocs{display:grid;gap:12px}
+.adocs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.adocs h3{grid-column:1/-1}
 .adocs h3{font-size:18px;margin-bottom:2px}
-@media (max-width:980px){.about-more{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:760px){.adocs{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:640px){.mgr{grid-template-columns:92px minmax(0,1fr);gap:14px}.mgr-t p{font-size:14px}}
 /* ============ responsive ============ */
 @media (min-width:981px) and (max-width:1180px){.f2{inset-inline-start:auto;inset-inline-end:3%}}
@@ -482,6 +482,33 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
  .lic-top img{width:80px;height:80px}.lic-top h3{font-size:17px}.qrrow img{width:80px;height:80px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none !important;scroll-behavior:auto !important}.float,.play span{animation:none !important}}
+/* executive manager + board dialogs */
+.pdlg{width:min(520px,94vw)}
+.pdlg.wide{width:min(780px,94vw)}
+.pd-body{overflow:auto;padding:clamp(16px,2.6vw,26px)}
+.pdlg .mgr{padding:0}
+.pdlg .mgr-t b{margin-top:0}
+.bd-lead{margin:0 0 16px;font-size:15px;color:var(--muted)}
+.bd-top,.bd-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.bd-top{grid-template-columns:minmax(0,1fr)}
+.bd-list{margin-top:10px}
+.bd-m{display:flex;align-items:center;gap:12px;min-width:0;padding:12px 14px;border:1px solid var(--line);border-radius:16px;background:#fff}
+.bd-top .bd-m{padding:16px;border-color:transparent;background:var(--mint)}
+.bd-av{width:44px;height:44px;flex:none;display:grid;place-items:center;border-radius:50%;background:var(--mint);color:var(--teal)}
+.bd-top .bd-av{width:52px;height:52px;background:#fff;box-shadow:0 0 0 2px var(--gold)}
+.bd-av .ico{width:22px;height:22px}
+.bd-m b{display:block;font:700 15px/1.55 'Alexandria',sans-serif;color:var(--teal-d);text-wrap:balance}
+.bd-top .bd-m b{font-size:16px}
+.bd-m div>span{display:block;font-size:13px;line-height:1.5;color:var(--muted)}
+.bd-top .bd-m div>span,.bd-m.vp div>span{color:var(--gold-d);font-weight:600}
+.bd-m.vp{background:var(--sand);border-color:transparent}
+.bd-m.vp .bd-av{background:#fff;box-shadow:0 0 0 2px var(--gold-l)}
+@media (max-width:640px){.bd-list{grid-template-columns:minmax(0,1fr)}}
+/* documents waiting for their files */
+.rep.soon{cursor:default}
+.rep.soon .ri{background:var(--sand);color:var(--muted)}
+.rep.soon .sn{color:var(--gold-d)!important;font-weight:600}
+@media (hover:hover){.rep.soon:hover{transform:none;box-shadow:none;border-color:var(--line)}}
 </style>
 </head>
 <body>
@@ -491,7 +518,7 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
   <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 12 5.6 5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2zM22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></g></symbol>
+  <symbol id="i-person" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.6"/><path d="M4.8 20c.9-3.6 3.7-5.6 7.2-5.6s6.3 2 7.2 5.6"/></g></symbol><symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></g></symbol>
   <symbol id="i-circle" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="4" r="1.6"/><circle cx="12" cy="20" r="1.6"/><circle cx="4" cy="12" r="1.6"/><circle cx="20" cy="12" r="1.6"/><circle cx="6.3" cy="6.3" r="1.6"/><circle cx="17.7" cy="17.7" r="1.6"/><circle cx="17.7" cy="6.3" r="1.6"/><circle cx="6.3" cy="17.7" r="1.6"/></g></symbol>
   <symbol id="i-teacher" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="7" r="3.5"/><path d="M2 21v-1.5A5.5 5.5 0 0 1 7.5 14h1A5.5 5.5 0 0 1 14 19.5V21"/><path d="M14 4h8v8h-5"/></g></symbol>
   <symbol id="i-mem" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6.5a2.5 2.5 0 0 0 0 5H19"/><path d="m9 10 2 2 4-4"/></g></symbol>
@@ -525,7 +552,7 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
   <a href="#" aria-label="جمعية وحي — الرئيسية"><img class="logo" src="assets/logo.webp" alt="شعار جمعية وحي" width="99" height="62"></a>
   <nav class="nav" aria-label="القائمة الرئيسية">
    <a class="navlink hide-l" href="#" aria-current="page">الرئيسية</a>
-   <div class="dd" id="aboutdd"><button class="navlink" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="aboutmenu">عن الجمعية<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="ddm" id="aboutmenu" role="menu"><a href="#about" role="menuitem">نبذة عن الجمعية</a><a href="#manager" role="menuitem">المسؤول التنفيذي</a><a href="#aboutdocs" role="menuitem">الخطة التشغيلية</a><a href="#aboutdocs" role="menuitem">شهادة الترخيص</a></div></div>
+   <div class="dd" id="aboutdd"><button class="navlink" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="aboutmenu">عن الجمعية<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="ddm" id="aboutmenu" role="menu"><a href="#about" role="menuitem">نبذة عن الجمعية</a><a href="#manager" role="menuitem" data-dlg="mgrDlg">المسؤول التنفيذي</a><a href="#board" role="menuitem" data-dlg="boardDlg">مجلس الإدارة</a><a href="#aboutdocs" role="menuitem">الخطة التشغيلية</a><a href="#aboutdocs" role="menuitem">شهادة الترخيص</a></div></div>
    <a class="navlink" href="#programs">برامجنا</a>
    <a class="navlink" href="#numbers">أرقامنا</a>
    <div class="dd" id="govdd"><button class="navlink" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="govmenu">الحوكمة<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="ddm" id="govmenu" role="menu"><a href="#governance" role="menuitem">تقييم الحوكمة</a><a href="#license" role="menuitem">الترخيص وجهات الإشراف</a><a href="#policies" role="menuitem">السياسات واللوائح</a></div></div>
@@ -540,11 +567,11 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
   </div>
  </div>
  <nav class="mnav" id="mnav" aria-label="قائمة الجوال"><div>
-  <div class="msub"><button class="mtog" type="button" aria-expanded="false" aria-controls="mg-1">عن الجمعية<span class="pl" aria-hidden="true"></span></button><div class="mlist" id="mg-1"><div><a href="#about">نبذة عن الجمعية</a><a href="#manager">المسؤول التنفيذي</a><a href="#aboutdocs">الخطة التشغيلية</a><a href="#aboutdocs">شهادة الترخيص</a></div></div></div>
+  <div class="msub"><button class="mtog" type="button" aria-expanded="false" aria-controls="mg-1">عن الجمعية<span class="pl" aria-hidden="true"></span></button><div class="mlist" id="mg-1"><div><a href="#about">نبذة عن الجمعية</a><a href="#manager" data-dlg="mgrDlg">المسؤول التنفيذي</a><a href="#board" data-dlg="boardDlg">مجلس الإدارة</a><a href="#aboutdocs">الخطة التشغيلية</a><a href="#aboutdocs">شهادة الترخيص</a></div></div></div>
   <a href="#programs">برامجنا</a>
   <a href="#numbers">أرقامنا</a>
   <a href="#monthly">الاستقطاع الشهري</a>
-  <div class="msub"><button class="mtog" type="button" aria-expanded="false" aria-controls="mg-2">الحوكمة<span class="pl" aria-hidden="true"></span></button><div class="mlist" id="mg-2"><div><a href="#governance">تقييم الحوكمة</a><a href="#license">الترخيص</a><a class="w" href="#policies">السياسات واللوائح</a></div></div></div>
+  <div class="msub"><button class="mtog" type="button" aria-expanded="false" aria-controls="mg-2">الحوكمة<span class="pl" aria-hidden="true"></span></button><div class="mlist" id="mg-2"><div><a href="#governance">تقييم الحوكمة</a><a href="#license">الترخيص</a><a href="#policies">السياسات واللوائح</a></div></div></div>
   <div class="msub"><button class="mtog" type="button" aria-expanded="false" aria-controls="mg-3">التقارير<span class="pl" aria-hidden="true"></span></button><div class="mlist" id="mg-3"><div><a href="#reports" data-rep="annual">السنوية</a><a href="#reports" data-rep="quarterly">ربع السنوية</a><a href="#reports" data-rep="monthly">الشهرية</a><a href="#reports" data-rep="programs">البرامج</a></div></div></div>
   <a href="#news">الأخبار</a>
   <a href="#contact">تواصل معنا</a>
@@ -566,7 +593,7 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
     <a class="btn btn-ghost" href="#monthly">اشترك في الاستقطاع الشهري<svg class="ico arrow"><use href="#i-arrow"/></svg></a>
    </div>
    <div class="trust">
-    <div><b class="num">305</b>طالبًا وطالبة</div><i></i>
+    <div><b class="num">311</b>طالبًا وطالبة</div><i></i>
     <div><b class="num">21</b>حلقة قرآنية</div><i></i>
     <div><b class="num">3149</b>رقم الترخيص</div>
    </div>
@@ -578,7 +605,7 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
      <path id="archLine" d="M-22 1262L-22 556C-22 236 214 128 500 -26C786 128 1022 236 1022 556L1022 1262" fill="none" stroke="#e1b84a" stroke-width="5" vector-effect="non-scaling-stroke" pathLength="1" stroke-dasharray="1 1"/>
     </svg>
    </div>
-   <div class="float f1"><span class="fi" style="background:var(--mint);color:var(--teal)"><svg class="ico"><use href="#i-mem"/></svg></span><div><b class="num">1,661</b><span>وجهًا حُفظ في أكتوبر</span></div></div>
+   <div class="float f1"><span class="fi" style="background:var(--mint);color:var(--teal)"><svg class="ico"><use href="#i-mem"/></svg></span><div><b class="num">1,698</b><span>وجهًا حُفظ في نوفمبر</span></div></div>
    <div class="float f2"><span class="fi" style="background:var(--gold-l);color:var(--gold-d)"><svg class="ico"><use href="#i-star8"/></svg></span><div><b><span class="num">8</span> خاتمات</b><span>لكتاب الله في 2025م</span></div></div>
   </div>
  </div>
@@ -630,15 +657,6 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
    <span class="goal"><i class="num">7</i>التعليم المتخصص لتلاوة القرآن وتحفيظه للفئات الاجتماعية</span>
   </div>
   <div class="about-more">
-   <div class="card mgr rvc" id="manager">
-    <div class="mgr-ph"><img src="assets/img/manager.webp" width="480" height="600" loading="lazy" decoding="async" alt="أ. سعود أحمد الحارثي، المسؤول التنفيذي لجمعية وحي"></div>
-    <div class="mgr-t">
-     <span class="kicker"><span class="dia"></span>المسؤول التنفيذي</span>
-     <b>أ. سعود أحمد الحارثي</b>
-     <span class="mgr-deg"><svg class="ico"><use href="#i-student"/></svg>الدرجة العلمية: ماجستير</span>
-     <a class="mgr-tel" href="tel:+966558323903"><svg class="ico"><use href="#i-phone"/></svg><span class="num">055 832 3903</span></a>
-    </div>
-   </div>
    <div class="adocs" id="aboutdocs">
     <h3 class="rv">وثائق الجمعية</h3>
     <a class="card rep rvc" href="assets/docs/wahy-operational-plan.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>الخطة التشغيلية <span class="num">2026</span>م</b><span>أهداف الجمعية ومؤشراتها للعام</span></div></a>
@@ -654,7 +672,7 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
  <div class="wrap" style="position:relative">
   <div class="shead">
    <div>
-    <span class="kicker"><span class="dia"></span><span>أرقام شهر أكتوبر <span class="num">2026</span>م</span></span>
+    <span class="kicker"><span class="dia"></span><span>أرقام شهر نوفمبر <span class="num">2026</span>م</span></span>
     <h2 class="h2" id="numH">في كل شهر…<br class="m"> آياتٌ تُحفظ وقلوبٌ تُعمر</h2>
    </div>
    <div class="tabs" role="tablist" aria-label="اختر القسم">
@@ -664,7 +682,7 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
    </div>
   </div>
   <div class="nboard" id="nboard"></div>
-  <div class="src"><span>المصدر: تقرير أرقام شهر أكتوبر <span class="num">2026</span>م — جمعية وحي</span><a href="assets/docs/wahy-october-2026.pdf" target="_blank" rel="noopener">عرض التقرير<svg class="ico arrow" style="width:16px;height:16px"><use href="#i-arrow"/></svg></a></div>
+  <div class="src"><span>المصدر: تقرير أرقام شهر نوفمبر <span class="num">2026</span>م — جمعية وحي</span><a href="assets/docs/wahy-november-2026.pdf" target="_blank" rel="noopener">عرض التقرير<svg class="ico arrow" style="width:16px;height:16px"><use href="#i-arrow"/></svg></a></div>
 
   <div class="harvest">
    <div class="hh"><span class="ti"><svg class="ico" style="width:24px;height:24px"><use href="#i-star8"/></svg></span><div><h3>حصاد عام <span class="num">2025</span>م</h3><span>في حلقات الجمعية الرجالية والنسائية</span></div></div>
@@ -852,14 +870,14 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
    <h3 class="rv">السياسات واللوائح</h3>
   </div>
   <div class="reports pols">
-   <a class="card rep" href="https://thfezmaysaan.org.sa/wp-content/uploads/2026/05/%EF%BF%BD%EF%BF%BD-%D9%84%D9%84%D9%86%D8%B4%D8%B1-%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A9-28-4-1447%D9%87%D9%80%EF%BF%BD.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>اللائحة الأساسية للجمعية</b><span>تحديث <span class="num">1447</span>هـ</span></div></a>
-   <a class="card rep" href="https://thfezmaysaan.org.sa/wp-content/uploads/2025/09/%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%AA%D8%B9%D8%A7%D8%B1%D8%B6-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D9%84%D8%AD.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>سياسة تعارض المصالح</b></div></a>
-   <a class="card rep" href="https://thfezmaysaan.org.sa/wp-content/uploads/2025/09/%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%AC%D9%85%D8%B9-%D8%A7%D9%84%D8%AA%D8%A8%D8%B1%D8%B9%D8%A7%D8%AA.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>سياسة جمع التبرعات</b></div></a>
-   <a class="card rep" href="https://thfezmaysaan.org.sa/wp-content/uploads/2025/09/%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%AE%D8%B5%D9%88%D8%B5%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>سياسة خصوصية البيانات</b></div></a>
-   <a class="card rep" href="https://thfezmaysaan.org.sa/wp-content/uploads/2025/09/%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D8%A7%D8%A8%D9%84%D8%A7%D8%BA-%D8%B9%D9%86-%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A7%D8%AA.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>سياسة الإبلاغ عن المخالفات</b></div></a>
-   <a class="card rep" href="https://thfezmaysaan.org.sa/wp-content/uploads/2025/09/%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D8%B8-%D8%A8%D8%A7%D9%84%D9%88%D8%AB%D8%A7%D8%A6%D9%82.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>سياسة الاحتفاظ بالوثائق</b></div></a>
-   <a class="card rep" href="https://thfezmaysaan.org.sa/wp-content/uploads/2025/09/%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A9-%D9%85%D8%B9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%81%D9%8A%D8%AF%D9%8A%D9%86.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>سياسة تنظيم العلاقة مع المستفيدين</b></div></a>
-   <a class="card rep" href="https://thfezmaysaan.org.sa/wp-content/uploads/2025/09/%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%AA%D8%B7%D9%88%D8%B9%D9%8A%D9%86.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>آلية إدارة المتطوعين</b></div></a>
+   <div class="card rep soon"><span class="ri">PDF</span><div><b>اللائحة الأساسية للجمعية</b><span>تحديث <span class="num">1447</span>هـ · <span class="sn">يُتاح قريبًا</span></span></div></div>
+   <div class="card rep soon"><span class="ri">PDF</span><div><b>سياسة تعارض المصالح</b><span class="sn">يُتاح قريبًا</span></div></div>
+   <div class="card rep soon"><span class="ri">PDF</span><div><b>سياسة جمع التبرعات</b><span class="sn">يُتاح قريبًا</span></div></div>
+   <div class="card rep soon"><span class="ri">PDF</span><div><b>سياسة خصوصية البيانات</b><span class="sn">يُتاح قريبًا</span></div></div>
+   <div class="card rep soon"><span class="ri">PDF</span><div><b>سياسة الإبلاغ عن المخالفات</b><span class="sn">يُتاح قريبًا</span></div></div>
+   <div class="card rep soon"><span class="ri">PDF</span><div><b>سياسة الاحتفاظ بالوثائق</b><span class="sn">يُتاح قريبًا</span></div></div>
+   <div class="card rep soon"><span class="ri">PDF</span><div><b>سياسة تنظيم العلاقة مع المستفيدين</b><span class="sn">يُتاح قريبًا</span></div></div>
+   <div class="card rep soon"><span class="ri">PDF</span><div><b>آلية إدارة المتطوعين</b><span class="sn">يُتاح قريبًا</span></div></div>
   </div>
   <div class="rephead" id="reports">
    <h3 class="rv">التقارير</h3>
@@ -873,14 +891,12 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
   <div class="reports" role="tabpanel" id="rp-annual" aria-labelledby="rt-annual">
    <a class="card rep" href="assets/docs/wahy-annual-report-2025.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>التقرير السنوي <span class="num">2025</span>م</b><span><span class="num">24</span> صفحة</span></div></a>
    <a class="card rep" href="assets/docs/wahy-financial-statements-2025.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>القوائم المالية <span class="num">2025</span>م</b><span>مع تقرير المراجع المستقل</span></div></a>
-   <a class="card rep" href="https://thfezmaysaan.org.sa/wp-content/uploads/2025/09/التقرير-السنوي.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>التقرير السنوي <span class="num">2024</span>م</b><span>إحصاءات العام <span class="num">1446</span>هـ</span></div></a>
-   <a class="card rep" href="https://thfezmaysaan.org.sa/wp-content/uploads/2025/09/التحفيظ-بميسان-2024م.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>القوائم المالية <span class="num">2024</span>م</b><span>مع تقرير المراجع المستقل</span></div></a>
-   <a class="card rep" href="https://thfezmaysaan.org.sa/wp-content/uploads/2025/09/الاحصائيات-لعام-2024م.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>إحصاءات الأنشطة <span class="num">2024</span>م</b><span>أنشطة الجمعية خلال العام</span></div></a>
   </div>
   <div class="reports" role="tabpanel" id="rp-quarterly" aria-labelledby="rt-quarterly" hidden>
    <a class="card rep" href="assets/docs/wahy-q1-2026.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>إحصاءات الربع الأول <span class="num">2026</span>م</b><span>الحلقات والمعلمون والمستفيدون</span></div></a>
   </div>
   <div class="reports" role="tabpanel" id="rp-monthly" aria-labelledby="rt-monthly" hidden>
+   <a class="card rep" href="assets/docs/wahy-november-2026.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>أرقام شهر نوفمبر <span class="num">2026</span>م</b><span><span class="num">21</span> حلقة · <span class="num">311</span> طالبًا وطالبة</span></div></a>
    <a class="card rep" href="assets/docs/wahy-october-2026.pdf" target="_blank" rel="noopener"><span class="ri">PDF</span><div><b>أرقام شهر أكتوبر <span class="num">2026</span>م</b><span><span class="num">21</span> حلقة · <span class="num">305</span> طالبًا وطالبة</span></div></a>
    <a class="card rep" href="assets/docs/wahy-september-2026.webp" target="_blank" rel="noopener" data-lb="أرقام شهر سبتمبر 2026م"><span class="ri">صورة</span><div><b>أرقام شهر سبتمبر <span class="num">2026</span>م</b><span><span class="num">20</span> حلقة · <span class="num">309</span> طالبًا وطالبة</span></div></a>
    <a class="card rep" href="assets/docs/wahy-april-2026.webp" target="_blank" rel="noopener" data-lb="أرقام شهر أبريل 2026م"><span class="ri">صورة</span><div><b>أرقام شهر أبريل <span class="num">2026</span>م</b><span><span class="num">20</span> حلقة · <span class="num">267</span> طالبًا وطالبة</span></div></a>
@@ -901,18 +917,18 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
     <span class="kicker rv"><span class="dia"></span>أخبار الجمعية</span>
     <h2 class="h2 rv" id="nh">آخر المستجدات</h2>
    </div>
-   <a class="btn btn-ghost rv" href="https://thfezmaysaan.org.sa/news/">كل الأخبار<svg class="ico arrow"><use href="#i-arrow"/></svg></a>
+   <a class="btn btn-ghost rv" href="https://x.com/WAHYORG" target="_blank" rel="noopener">تابع أخبارنا<svg class="ico arrow"><use href="#i-arrow"/></svg></a>
   </div>
   <div class="ngrid">
-   <a class="card ncard rvc" href="assets/docs/wahy-october-2026.pdf" target="_blank" rel="noopener">
-    <div class="nimg"><img src="assets/img/news-oct.webp" alt="إنفوجرافيك أرقام شهر أكتوبر 2026" loading="lazy" width="579" height="434"></div>
-    <div class="nb"><span class="chip">إحصاءات</span><h3>أرقام شهر أكتوبر <span class="num">2026</span>م: <span class="num">305</span> طالبًا وطالبة في <span class="num">21</span> حلقة</h3><p>حُفظ خلال الشهر <span class="num">1,661</span> وجهًا، وروجع <span class="num">4,547</span> وجهًا في القسمين الرجالي والنسائي.</p><span class="more">اقرأ التفاصيل<svg class="ico arrow" style="width:16px;height:16px"><use href="#i-arrow"/></svg></span></div>
+   <a class="card ncard rvc" href="assets/docs/wahy-november-2026.pdf" target="_blank" rel="noopener">
+    <div class="nimg"><img src="assets/img/news-nov.webp" alt="إنفوجرافيك أرقام شهر نوفمبر 2026" loading="lazy" width="1158" height="868"></div>
+    <div class="nb"><span class="chip">إحصاءات</span><h3>أرقام شهر نوفمبر <span class="num">2026</span>م: <span class="num">311</span> طالبًا وطالبة في <span class="num">21</span> حلقة</h3><p>حُفظ خلال الشهر أكثر من <span class="num">1,698</span> وجهًا، وروجع أكثر من <span class="num">6,426</span> وجهًا في القسمين الرجالي والنسائي.</p><span class="more">اقرأ التفاصيل<svg class="ico arrow" style="width:16px;height:16px"><use href="#i-arrow"/></svg></span></div>
    </a>
    <a class="card ncard rvc" href="assets/docs/wahy-summer-camp-1448.pdf" target="_blank" rel="noopener">
     <div class="nimg"><img src="assets/img/g02.webp" alt="طالب في المجمع الصيفي" loading="lazy" style="object-position:50% 30%"></div>
     <div class="nb"><span class="chip">برامج</span><h3>اختتام المجمع الصيفي لعام <span class="num">1448</span>هـ</h3><p><span class="num">122</span> طالبًا وطالبة، و<span class="num">47</span> جزءًا سردًا.</p><span class="more">التقرير الختامي<svg class="ico arrow" style="width:16px;height:16px"><use href="#i-arrow"/></svg></span></div>
    </a>
-   <a class="card ncard rvc" href="https://thfezmaysaan.org.sa/news/">
+   <a class="card ncard rvc" href="assets/news-jobs.webp" target="_blank" rel="noopener" data-lb="إعلان وظائف جمعية وحي">
     <div class="nimg"><img src="assets/news-jobs.webp" alt="إعلان وظائف جمعية وحي" loading="lazy"></div>
     <div class="nb"><span class="chip">الوظائف</span><h3>تعلن الجمعية عن وظائف شاغرة</h3><span class="more">اقرأ الخبر<svg class="ico arrow" style="width:16px;height:16px"><use href="#i-arrow"/></svg></span></div>
    </a>
@@ -951,7 +967,7 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
    <a href="#about">عن الجمعية</a>
    <a href="#programs">برامجنا</a>
    <a href="#numbers">أرقامنا</a>
-   <a href="https://thfezmaysaan.org.sa/wazaef/">الوظائف</a>
+   <a href="assets/news-jobs.webp" target="_blank" rel="noopener" data-lb="إعلان وظائف جمعية وحي">الوظائف</a>
   </div>
   <div class="fcol">
    <h3>الشفافية</h3>
@@ -965,6 +981,25 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
  <div class="wrap copyr"><span>جميع الحقوق محفوظة لجمعية وحي © <span class="num">2026</span></span><span>الرقم الوطني الموحد <span class="num">7009227070</span></span></div>
 </footer>
 
+<dialog class="lb pdlg" id="mgrDlg" aria-labelledby="mgrDlgT"><div class="lb-bar"><b id="mgrDlgT">المسؤول التنفيذي</b><button type="button" class="dx" aria-label="إغلاق" autofocus><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+ <div class="pd-body" id="manager">
+  <div class="mgr">
+   <div class="mgr-ph"><img src="assets/img/manager.webp" width="480" height="600" loading="lazy" decoding="async" alt="أ. سعود أحمد الحارثي، المسؤول التنفيذي لجمعية وحي"></div>
+   <div class="mgr-t">
+    <b>أ. سعود أحمد الحارثي</b>
+    <span class="mgr-deg"><svg class="ico"><use href="#i-student"/></svg>الدرجة العلمية: ماجستير</span>
+    <a class="mgr-tel" href="tel:+966558323903"><svg class="ico"><use href="#i-phone"/></svg><span class="num">055 832 3903</span></a>
+   </div>
+  </div>
+ </div>
+</dialog>
+<dialog class="lb pdlg wide" id="boardDlg" aria-labelledby="boardDlgT"><div class="lb-bar"><b id="boardDlgT">أعضاء مجلس الإدارة</b><button type="button" class="dx" aria-label="إغلاق" autofocus><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+ <div class="pd-body" id="board">
+  <p class="bd-lead">مجلس إدارة الجمعية المعتمد للدورة الممتدة حتى عام <span class="num">2029</span>م، ويضم <span class="num">7</span> أعضاء.</p>
+  <ul class="bd-top"><li class="bd-m"><span class="bd-av" aria-hidden="true"><svg class="ico"><use href="#i-person"/></svg></span><div><b>عبدالله بن جارالله بن عواض الحارثي</b><span>رئيس مجلس الإدارة</span></div></li></ul>
+  <ul class="bd-list"><li class="bd-m vp"><span class="bd-av" aria-hidden="true"><svg class="ico"><use href="#i-person"/></svg></span><div><b>محمد بن عواض بن سعد الحارثي</b><span>نائب رئيس مجلس الإدارة</span></div></li><li class="bd-m"><span class="bd-av" aria-hidden="true"><svg class="ico"><use href="#i-person"/></svg></span><div><b>عوض حاسن دخيل الله الحارثي</b><span>عضو مجلس الإدارة</span></div></li><li class="bd-m"><span class="bd-av" aria-hidden="true"><svg class="ico"><use href="#i-person"/></svg></span><div><b>عادل زيد سالم الحارثي</b><span>عضو مجلس الإدارة</span></div></li><li class="bd-m"><span class="bd-av" aria-hidden="true"><svg class="ico"><use href="#i-person"/></svg></span><div><b>بدر علي حامد الحارثي</b><span>عضو مجلس الإدارة</span></div></li><li class="bd-m"><span class="bd-av" aria-hidden="true"><svg class="ico"><use href="#i-person"/></svg></span><div><b>تركي جابر عسيكر القثامي</b><span>عضو مجلس الإدارة</span></div></li><li class="bd-m"><span class="bd-av" aria-hidden="true"><svg class="ico"><use href="#i-person"/></svg></span><div><b>محمد بن ضيف الله بن سعيد الحارثي</b><span>عضو مجلس الإدارة</span></div></li></ul>
+ </div>
+</dialog>
 <dialog class="lb" id="lb" aria-label="عرض التقرير"><div class="lb-bar"><b id="lbT"></b><a id="lbO" href="#" target="_blank" rel="noopener">فتح بحجم كامل</a><button type="button" id="lbX" aria-label="إغلاق" autofocus><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><div class="lb-body"><img id="lbI" alt=""></div></dialog>
 <div class="toast" id="toast" role="status" aria-live="polite"><svg class="ico"><use href="#i-check"/></svg><span id="toastT">تم النسخ</span></div>
 
@@ -973,7 +1008,7 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
 <script>
 (()=>{
  const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
- const fmt=n=>Math.round(n).toLocaleString('en-US');
+ const fmt=n=>Math.round(n).toLocaleString('en-US'), fmtX=n=>n.toLocaleString('en-US',{maximumFractionDigits:2});
  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
  // ---- header + menu
@@ -1003,6 +1038,11 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
  const setRep=(k,focus)=>{ rtabs.forEach(t=>{ const on=t.dataset.k===k; t.setAttribute('aria-selected',String(on)); t.tabIndex=on?0:-1; const pn=document.getElementById('rp-'+t.dataset.k); if(on&&pn.hidden){pn.hidden=false;pn.classList.remove('in');void pn.offsetWidth;pn.classList.add('in');} else if(!on) pn.hidden=true; if(on&&focus) t.focus(); }); };
  rtabs.forEach((t,i)=>{ t.addEventListener('click',()=>setRep(t.dataset.k)); t.addEventListener('keydown',e=>{ const d=e.key==='ArrowLeft'?1:e.key==='ArrowRight'?-1:0; if(!d) return; e.preventDefault(); setRep(rtabs[(i+d+rtabs.length)%rtabs.length].dataset.k,true); }); });
  document.querySelectorAll('[data-rep]').forEach(a=>a.addEventListener('click',()=>setRep(a.dataset.rep)));
+ // executive manager + board open in dialogs (not shown in the page flow)
+ const openDlg=id=>{ const d=document.getElementById(id); if(!d) return; if(d.showModal){ if(!d.open) d.showModal(); } else d.setAttribute('open',''); };
+ $$('.pdlg').forEach(d=>{ d.querySelector('.dx').addEventListener('click',()=>d.close()); d.addEventListener('click',e=>{ if(e.target===d) d.close(); }); });
+ $$('[data-dlg]').forEach(a=>a.addEventListener('click',e=>{ e.preventDefault(); e.stopPropagation(); setMenu(false); dds.forEach(x=>setDD(x,false)); a.blur(); openDlg(a.dataset.dlg); }));
+ if(location.hash==='#manager') openDlg('mgrDlg'); else if(location.hash==='#board') openDlg('boardDlg');
  // image reports open in a lightbox (falls back to a new tab where <dialog> is missing)
  const lb=$('#lb');
  if(lb&&lb.showModal){
@@ -1056,26 +1096,26 @@ a:hover .arrow,button:hover .arrow{transform:translateX(-4px)}
   requestAnimationFrame(ltick);
  }
 
- // ---- numbers with tabs (October 2026 report)
+ // ---- numbers with tabs (November 2026 report)
  const M=[
-  {ic:'i-users', l:{all:'طالبًا وطالبة',men:'طالبًا',women:'طالبة'}, m:65, w:240},
+  {ic:'i-users', l:{all:'طالبًا وطالبة',men:'طالبًا',women:'طالبة'}, m:77, w:234},
   {ic:'i-circle',l:{all:'حلقة قرآنية',men:'حلقات قرآنية',women:'حلقة قرآنية'}, m:7, w:14},
   {ic:'i-teacher',l:{all:'معلمًا ومعلمة',men:'معلمين',women:'معلمة'}, m:3, w:12},
-  {ic:'i-mem',   l:{all:'وجهًا محفوظًا',men:'وجهًا محفوظًا',women:'أوجه محفوظة'}, m:352, w:1309},
-  {ic:'i-rev',   l:{all:'وجهًا مراجَعًا',men:'وجهًا مراجَعًا',women:'وجهًا مراجَعًا'}, m:1336, w:3211}
+  {ic:'i-mem',   l:{all:'وجهًا محفوظًا',men:'وجهًا محفوظًا',women:'أوجه محفوظة'}, m:345, w:1353.25},
+  {ic:'i-rev',   l:{all:'وجهًا مراجَعًا',men:'وجهًا مراجَعًا',women:'وجهًا مراجَعًا'}, m:2402, w:4024.5}
  ];
  const board=$('#nboard');
  board.innerHTML=M.map((d,i)=>`<article class="ntile${i===0?' feat':''}">
   <div class="nt-h"><span class="ti"><svg class="ico" style="width:24px;height:24px"><use href="#${d.ic}"/></svg></span><span class="nl">${d.l.all}</span></div>
-  <b class="num nv">${fmt(d.m+d.w)}</b>
+  <b class="num nv">${fmtX(d.m+d.w)}</b>
   ${i===0?'<p class="note">يحفظون كتاب الله ويراجعونه كل يوم في الحلقات الرجالية والدور النسائية.</p>':''}
   <div class="split" aria-hidden="true"><i class="sm"></i><i class="sw"></i></div>
-  <div class="legend"><span class="lm"><i class="dot m"></i>${i===0?'القسم الرجالي':'رجالي'} <b class="num">${fmt(d.m)}</b></span><span class="lw"><i class="dot w"></i>${i===0?'القسم النسائي':'نسائي'} <b class="num">${fmt(d.w)}</b></span></div>
+  <div class="legend"><span class="lm"><i class="dot m"></i>${i===0?'القسم الرجالي':'رجالي'} <b class="num">${fmtX(d.m)}</b></span><span class="lw"><i class="dot w"></i>${i===0?'القسم النسائي':'نسائي'} <b class="num">${fmtX(d.w)}</b></span></div>
  </article>`).join('');
  const T=$$('#nboard .ntile').map(t=>({nv:t.querySelector('.nv'),nl:t.querySelector('.nl'),sm:t.querySelector('.sm'),sw:t.querySelector('.sw'),lm:t.querySelector('.lm'),lw:t.querySelector('.lw')}));
  const countTo=(el,to,dur=1.1)=>{ const from=+el.dataset.cur||0; el.dataset.cur=to;
-   if(reduce||!window.gsap||!dur){el.textContent=fmt(to);return;}
-   const o={v:from}; gsap.to(o,{v:to,duration:dur,ease:'power2.out',onUpdate:()=>el.textContent=fmt(o.v)}); };
+   if(reduce||!window.gsap||!dur){el.textContent=fmtX(to);return;}
+   const o={v:from}; gsap.to(o,{v:to,duration:dur,ease:'power2.out',onUpdate:()=>el.textContent=fmt(o.v),onComplete:()=>el.textContent=fmtX(to)}); };
  let mode='all';
  const setMode=(k,dur=.8)=>{ mode=k; M.forEach((d,i)=>{ const t=T[i], tot=d.m+d.w;
    countTo(t.nv, k==='all'?tot:(k==='men'?d.m:d.w), dur); t.nl.textContent=d.l[k];
